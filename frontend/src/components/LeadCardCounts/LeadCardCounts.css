@@ -1,0 +1,84 @@
+.lead-count-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.lead-count-card {
+  min-width: 0;
+  padding: 20px;
+  border: 1px solid #dfe5eb;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 2px 4px rgb(15 23 42 / 5%);
+}
+
+.lead-count-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.lead-count-label {
+  margin: 0;
+  color: #475569;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.lead-count-value {
+  margin: 7px 0 2px;
+  color: #111827;
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  line-height: 1.2;
+}
+
+.lead-count-note {
+  margin: 0;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.lead-count-badge {
+  padding: 3px 8px;
+  border-radius: 999px;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.lead-count-card--new .lead-count-badge {
+  background: #43bfd0;
+}
+
+.lead-count-card--contacted .lead-count-badge {
+  background: #eab523;
+}
+
+.lead-count-card--interested .lead-count-badge {
+  background: #39ae78;
+}
+
+@media (max-width: 1000px) {
+  .lead-count-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .lead-count-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .lead-count-card {
+    padding: 16px;
+  }
+}
