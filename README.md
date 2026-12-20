@@ -80,9 +80,19 @@ The **Source** column and the **Source URL** field link back to the OpenStreetMa
 ## Dataset and collection method
 
 - **Source:** OpenStreetMap, collected with the Overpass API.
-- **Query:** `collection/overpass_query.txt`. It selects named restaurants, cafés, and hotels in Cebu City, Mandaue, and Lapu-Lapu.
-- **Cleaning script:** `collection/clean_leads.js`.
-- **Final dataset:** `collection/leads.csv`, with 1,349 leads (736 restaurants, 332 cafés, 281 hotels). The backend loads an identical copy from `backend/src/main/resources/leads.csv`.
+- **Query:** `collection/overpass_query.txt`. It selects named restaurants, cafés, and hotels inside one city area. It was run once each for Cebu City, Mandaue, and Lapu-Lapu, so each record can be assigned the city it was collected from.
+- **Raw results:** `collection/raw-cebucity.json`, `collection/raw-mandaue.json`, and `collection/raw-lapulapu.json`.
+- **Cleaning script:** `collection/clean_leads.js`. It maps categories, builds the address, normalizes city names, keeps the OpenStreetMap source URL, and drops duplicate listings of the same branch.
+- **Final dataset:** `collection/leads.csv`, with 1,351 leads (737 restaurants, 332 cafés, 282 hotels). The backend loads a copy from `backend/src/main/resources/leads.csv`.
+
+### Regenerating the data
+
+1. Open https://overpass-turbo.eu/.
+2. Run the query in `collection/overpass_query.txt` for Cebu City. Then change the area line and run it again for Mandaue and for Lapu-Lapu:
+   ```text
+   area["name"="Cebu City"]["admin_level"="6"]->.searchArea;
+   area["name"="Mandaue"]["admin_level"="6"]->.searchArea;
+   area["name"="Lapu-Lapu"]->.searchArea;
 
 ### Fields
 
