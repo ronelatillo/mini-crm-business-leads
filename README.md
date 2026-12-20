@@ -50,7 +50,7 @@ Open the URL Vite prints, usually http://localhost:5173. The dev server forwards
 
 ## Loading the leads
 
-You don't need a separate import step. On startup, `DataSeeder` checks whether the database is empty. If it is, it loads every row of `backend/src/main/resources/leads.csv`. The console then prints `Rows: <count>`. If the database already has leads, the seeder does nothing, so your edits are never overwritten.
+You don't need a separate import step. On startup, `DataSeeder` checks whether the database is empty. If it is, it loads every row of `backend/src/main/resources/leads.csv`. The console then prints `Seeded rows: <count>, skipped: <count>`. If the database already has leads, the seeder does nothing, so your edits are never overwritten.
 
 To reset the database and reload the original leads:
 
@@ -85,6 +85,21 @@ The **Source** column and the **Source URL** field link back to the OpenStreetMa
 - **Cleaning script:** `collection/clean_leads.js`. It maps categories, builds the address, normalizes city names, keeps the OpenStreetMap source URL, and drops duplicate listings of the same branch.
 - **Final dataset:** `collection/leads.csv`, with 1,351 leads (737 restaurants, 332 cafés, 282 hotels). The backend loads a copy from `backend/src/main/resources/leads.csv`.
 
+### Fields
+
+| Field | Notes |
+|---|---|
+| name, category, city, address, sourceUrl | Required. Every record has an OpenStreetMap source URL. |
+| phone, email, website | Only filled in when published in OpenStreetMap. Missing values are left blank. |
+| status | Starts as `New`. |
+| notes | Starts empty. |
+
+If a place has no street address tags, the address column holds its coordinates (`lat, lon`) as the location.
+
+### Uniqueness
+
+Listings with the same name and the same location (coordinates rounded to 4 decimals, about 11 m) count once. Branches at different locations stay as separate leads.
+
 ### Regenerating the data
 
 1. Open https://overpass-turbo.eu/.
@@ -102,22 +117,6 @@ The **Source** column and the **Source URL** field link back to the OpenStreetMa
    ```
    This overwrites `leads.csv` in `collection/`.
 5. Copy it to `backend/src/main/resources/leads.csv`, then reset the database (see **Loading the leads**) to load it.
-   
-### Fields
-
-| Field | Notes |
-|---|---|
-| name, category, city, address, sourceUrl | Required. Every record has an OpenStreetMap source URL. |
-| phone, email, website | Only filled in when published in OpenStreetMap. Missing values are left blank. |
-| status | Starts as `New`. |
-| notes | Starts empty. |
-
-If a place has no street address tags, the address column holds its coordinates (`lat, lon`) as the location.
-
-### Uniqueness
-
-Listings with the same name and the same location (coordinates rounded to 4 decimals, about 11 m) count once. Branches at different locations stay as separate leads.
-
 
 ## API
 
