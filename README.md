@@ -93,11 +93,15 @@ The **Source** column and the **Source URL** field link back to the OpenStreetMa
    area["name"="Cebu City"]["admin_level"="6"]->.searchArea;
    area["name"="Mandaue"]["admin_level"="6"]->.searchArea;
    area["name"="Lapu-Lapu"]->.searchArea;
+   ```
 3. For each result, click **Export**, then **raw data directly from Overpass API**, and save the JSON as `raw-cebucity.json`, `raw-mandaue.json`, or `raw-lapulapu.json` in `collection/`.
 4. Run the cleaner from inside `collection/`:
    ```bash
    cd collection
    node clean_leads.js
+   ```
+   This overwrites `leads.csv` in `collection/`.
+5. Copy it to `backend/src/main/resources/leads.csv`, then reset the database (see **Loading the leads**) to load it.
    
 ### Fields
 
@@ -114,17 +118,6 @@ If a place has no street address tags, the address column holds its coordinates 
 
 Listings with the same name and the same location (coordinates rounded to 4 decimals, about 11 m) count once. Branches at different locations stay as separate leads.
 
-### Regenerating the data
-
-1. Open https://overpass-turbo.eu/, paste the query from `collection/overpass_query.txt`, and click **Run**.
-2. Export the result as raw JSON and save it as `collection/raw_overpass.json`.
-3. Run the cleaner from inside `collection/`:
-   ```bash
-   cd collection
-   node clean_leads.js
-   ```
-   This writes a new `leads.csv` in `collection/`.
-4. Copy it to `backend/src/main/resources/leads.csv`, then reset the database (see **Loading the leads**) to load it.
 
 ## API
 
