@@ -1,0 +1,3643 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-20T17:43:17Z",
+    "timestamp_areas_base": "2026-12-20T13:04:20Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 355114578,
+  "lat": 10.3127420,
+  "lon": 124.0240790,
+  "tags": {
+    "addr:city": "Lapu-Lapu",
+    "addr:housenumber": "168",
+    "addr:street": "Punta Engaño Road",
+    "amenity": "restaurant",
+    "cuisine": "japanese",
+    "name": "Kaishu",
+    "name:ja": "海舟",
+    "opening_hours": "11:30-14:00,17:30-22:00",
+    "phone": "+63 917－620－3977",
+    "source:ph": "cfbate"
+  }
+},
+{
+  "type": "node",
+  "id": 355114591,
+  "lat": 10.3043543,
+  "lon": 123.9601893,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "AA's BBQ Restaurant",
+    "source:ph": "cfbate"
+  }
+},
+{
+  "type": "node",
+  "id": 566526707,
+  "lat": 10.3228762,
+  "lon": 123.9697186,
+  "tags": {
+    "name": "HR Tourist Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 600414739,
+  "lat": 10.3137842,
+  "lon": 123.9576993,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "regional",
+    "name": "Green AP"
+  }
+},
+{
+  "type": "node",
+  "id": 939010059,
+  "lat": 10.3251808,
+  "lon": 123.9775123,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "Starbucks",
+    "brand:wikidata": "Q37158",
+    "cuisine": "coffee_shop",
+    "name": "Starbucks",
+    "official_name": "Starbucks Coffee",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1474886272,
+  "lat": 10.3143389,
+  "lon": 124.0261339,
+  "tags": {
+    "name": "BE Resorts Mactan",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 1480817223,
+  "lat": 10.3246422,
+  "lon": 123.9774059,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "japanese",
+    "name": "Nonki"
+  }
+},
+{
+  "type": "node",
+  "id": 1480817452,
+  "lat": 10.3256085,
+  "lon": 123.9768396,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "italian",
+    "name": "La Tegola",
+    "source": "Bing"
+  }
+},
+{
+  "type": "node",
+  "id": 1793991869,
+  "lat": 10.2935114,
+  "lon": 123.9876713,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Wombat's Womb Cafe"
+  }
+},
+{
+  "type": "node",
+  "id": 1793991876,
+  "lat": 10.2936988,
+  "lon": 123.9879314,
+  "tags": {
+    "addr:street": "Pajac - Maribago Road",
+    "amenity": "cafe",
+    "name": "Wombat's Womb Cafe"
+  }
+},
+{
+  "type": "node",
+  "id": 2093558132,
+  "lat": 10.2888190,
+  "lon": 124.0058272,
+  "tags": {
+    "leisure": "beach_resort",
+    "name": "Costabella Resort",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 2305283899,
+  "lat": 10.2943348,
+  "lon": 123.9879629,
+  "tags": {
+    "addr:city": "Lapulapu",
+    "addr:postcode": "6015",
+    "addr:street": "Pajac - Maribago Road",
+    "internet_access": "yes",
+    "name": "Cebu Phoenix Villa Hotel",
+    "name:zh": "宿务凤凰居别墅酒店",
+    "rooms": "5",
+    "smoking": "no",
+    "stars": "3",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 2321451931,
+  "lat": 10.3137022,
+  "lon": 124.0038423,
+  "tags": {
+    "addr:city": "Lapu-Lapu",
+    "addr:postcode": "6015",
+    "addr:street": "Manuel L. Quezon National Highway",
+    "amenity": "restaurant",
+    "name": "El Sueño Resort and Restaurant"
+  }
+},
+{
+  "type": "node",
+  "id": 2321456767,
+  "lat": 10.3257089,
+  "lon": 123.9754109,
+  "tags": {
+    "name": "Island Stay Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 2321456861,
+  "lat": 10.3230543,
+  "lon": 123.9785706,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Go Dong Ri Korean"
+  }
+},
+{
+  "type": "node",
+  "id": 2322908058,
+  "lat": 10.3254518,
+  "lon": 123.9769108,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Hukad sa Golden Cowrie"
+  }
+},
+{
+  "type": "node",
+  "id": 2328889080,
+  "lat": 10.2871876,
+  "lon": 123.9990446,
+  "tags": {
+    "name": "Cebu White Sands Resort and Spa",
+    "source": "Bing",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 2328889086,
+  "lat": 10.2864542,
+  "lon": 123.9993454,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Patio Gavino"
+  }
+},
+{
+  "type": "node",
+  "id": 2747238137,
+  "lat": 10.2027401,
+  "lon": 124.0180282,
+  "tags": {
+    "name": "Caohagan House",
+    "tourism": "hotel",
+    "website": "http://www.caohagan.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 3573941597,
+  "lat": 10.2852634,
+  "lon": 123.9692664,
+  "tags": {
+    "name": "BSM Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 3602919136,
+  "lat": 10.2855819,
+  "lon": 123.9695766,
+  "tags": {
+    "name": "Hotel California",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 3796465058,
+  "lat": 10.2994770,
+  "lon": 123.9757377,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "La Bodega"
+  }
+},
+{
+  "type": "node",
+  "id": 3910391253,
+  "lat": 10.2967682,
+  "lon": 123.9642237,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "The Oriental Spice Gourmet",
+    "phone": "+63 32 4060814",
+    "website": "https://m.facebook.com/pages/The-Oriental-Spice-Gourmet/225084734205344"
+  }
+},
+{
+  "type": "node",
+  "id": 3996881999,
+  "lat": 10.2871680,
+  "lon": 124.0033089,
+  "tags": {
+    "name": "Blue Ocean Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4108990891,
+  "lat": 10.3138147,
+  "lon": 123.9625870,
+  "tags": {
+    "addr:street": "Sangi New Road",
+    "name": "Wow Lodge Pension House",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4113477289,
+  "lat": 10.3111279,
+  "lon": 123.9540233,
+  "tags": {
+    "name": "Wow Lodge",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4165939819,
+  "lat": 10.3255802,
+  "lon": 123.9764368,
+  "tags": {
+    "amenity": "restaurant",
+    "check_date": "2025-12-08",
+    "cuisine": "filipino",
+    "name": "Zubuchon"
+  }
+},
+{
+  "type": "node",
+  "id": 4198377068,
+  "lat": 10.3226594,
+  "lon": 123.9771201,
+  "tags": {
+    "name": "Park Hill Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4249346290,
+  "lat": 10.3231779,
+  "lon": 123.9716638,
+  "tags": {
+    "name": "Chalet de Mactan",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4345854900,
+  "lat": 10.2887714,
+  "lon": 123.9989190,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "filipino",
+    "name": "Maribago Grill",
+    "name:ja": "マリバゴグリル",
+    "opening_hours": "Mo-Su 11:00-22:00",
+    "phone": "+63 32 495 8187"
+  }
+},
+{
+  "type": "node",
+  "id": 4456194572,
+  "lat": 10.2980343,
+  "lon": 123.9464365,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Cafe Armenia"
+  }
+},
+{
+  "type": "node",
+  "id": 4459928092,
+  "lat": 10.2907289,
+  "lon": 123.9679336,
+  "tags": {
+    "addr:city": "Lapu-Lapu",
+    "addr:postcode": "6015",
+    "addr:street": "Kagudoy Road",
+    "amenity": "restaurant",
+    "cuisine": "chicken",
+    "name": "Boss Manok",
+    "opening_hours": "Mo-Su 22:00-10:00"
+  }
+},
+{
+  "type": "node",
+  "id": 4488395217,
+  "lat": 10.3215930,
+  "lon": 123.9687417,
+  "tags": {
+    "name": "1st avenue appartelle",
+    "name:en": "1st avenue appartelle",
+    "name:it": "1st Avenue Appartelle",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4539362089,
+  "lat": 10.2924180,
+  "lon": 123.9715285,
+  "tags": {
+    "name": "MB's Garden Inn",
+    "name:en": "MB's Garden Inn",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4567645693,
+  "lat": 10.3148152,
+  "lon": 123.9981544,
+  "tags": {
+    "name": "ISLA resort",
+    "name:en": "ISLA resort",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4617938389,
+  "lat": 10.2994935,
+  "lon": 123.9781455,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Slider shack",
+    "name:en": "Slider shack"
+  }
+},
+{
+  "type": "node",
+  "id": 4617938689,
+  "lat": 10.2904289,
+  "lon": 123.9674213,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "chinese",
+    "name": "Ngohiong express",
+    "name:en": "Ngohiong express"
+  }
+},
+{
+  "type": "node",
+  "id": 4620718689,
+  "lat": 10.2901741,
+  "lon": 123.9673667,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Gerardos",
+    "name:en": "Gerardos"
+  }
+},
+{
+  "type": "node",
+  "id": 4630854910,
+  "lat": 10.3162453,
+  "lon": 123.9794356,
+  "tags": {
+    "addr:housename": "Mactan–Cebu International Airport Terminal 1",
+    "amenity": "cafe",
+    "coffee": "no",
+    "description": "juice bar",
+    "name": "Tubo Cane Juice"
+  }
+},
+{
+  "type": "node",
+  "id": 4630854916,
+  "lat": 10.3162268,
+  "lon": 123.9793717,
+  "tags": {
+    "addr:housename": "Mactan–Cebu International Airport Terminal 1",
+    "amenity": "cafe",
+    "cuisine": "coffee_shop",
+    "name": "Bo's Coffee"
+  }
+},
+{
+  "type": "node",
+  "id": 4648411800,
+  "lat": 10.3126207,
+  "lon": 123.9559866,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Sweet Street",
+    "name:en": "Sweet Street"
+  }
+},
+{
+  "type": "node",
+  "id": 4648425094,
+  "lat": 10.3131618,
+  "lon": 123.9561094,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "chinese",
+    "name": "Dimsum Break",
+    "name:en": "Dimsum Break"
+  }
+},
+{
+  "type": "node",
+  "id": 4648425991,
+  "lat": 10.2915328,
+  "lon": 123.9688088,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "international;fish_and_chips;italian_pizza;pizza",
+    "name": "DYG Restobar",
+    "name:en": "Mb's Tavern"
+  }
+},
+{
+  "type": "node",
+  "id": 4648461694,
+  "lat": 10.3259536,
+  "lon": 123.9762453,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "seafood",
+    "name": "Seafood Island",
+    "name:en": "Seafood Island"
+  }
+},
+{
+  "type": "node",
+  "id": 4648461695,
+  "lat": 10.3131913,
+  "lon": 123.9561489,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "filipino",
+    "name": "Pancit Malabon Express",
+    "name:en": "Pancit Malabon Express"
+  }
+},
+{
+  "type": "node",
+  "id": 4665592993,
+  "lat": 10.3128194,
+  "lon": 123.9559078,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Sweet Street",
+    "name:en": "Sweet Street"
+  }
+},
+{
+  "type": "node",
+  "id": 4697504995,
+  "lat": 10.2859798,
+  "lon": 123.9694359,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Moon cafe",
+    "name:en": "Moon cafe"
+  }
+},
+{
+  "type": "node",
+  "id": 4708436294,
+  "lat": 10.2860124,
+  "lon": 123.9697981,
+  "tags": {
+    "amenity": "cafe",
+    "internet_access": "wlan",
+    "name": "Gentleman Cafe",
+    "name:en": "Gentleman Cafe"
+  }
+},
+{
+  "type": "node",
+  "id": 4717732112,
+  "lat": 10.3210427,
+  "lon": 123.9679730,
+  "tags": {
+    "addr:city": "Lapu-Lapu",
+    "addr:postcode": "6015",
+    "addr:street": "Manuel L. Quezon National Highway",
+    "name": "Goldberry Suites & Hotel",
+    "phone": "+63 32 239 0000",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4717777236,
+  "lat": 10.3209955,
+  "lon": 123.9677278,
+  "tags": {
+    "addr:city": "Lapu-Lapu",
+    "addr:postcode": "6015",
+    "addr:street": "Manuel L. Quezon National Highway",
+    "amenity": "restaurant",
+    "cuisine": "Filipino, American",
+    "name": "Rabbit Hole",
+    "opening_hours": "6:30 - 23:00"
+  }
+},
+{
+  "type": "node",
+  "id": 4727288093,
+  "lat": 10.3011862,
+  "lon": 123.9632203,
+  "tags": {
+    "air_conditioning": "yes",
+    "amenity": "cafe",
+    "check_date": "2025-08-26",
+    "cuisine": "coffee_shop",
+    "internet_access": "wlan",
+    "level": "0",
+    "name": "Cafe Talk",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "outdoor_seating": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 4727288094,
+  "lat": 10.2965137,
+  "lon": 124.0007739,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Aa Barbeque",
+    "name:en": "Aa Barbeque"
+  }
+},
+{
+  "type": "node",
+  "id": 4727304893,
+  "lat": 10.2902481,
+  "lon": 123.9981283,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "filipino",
+    "name": "Kainan"
+  }
+},
+{
+  "type": "node",
+  "id": 4727305094,
+  "lat": 10.2953568,
+  "lon": 123.9988575,
+  "tags": {
+    "addr:city": "lapulapu city",
+    "addr:housename": "Kingspa Building",
+    "addr:postcode": "6015",
+    "addr:street": "Mactan Circumferential Road",
+    "amenity": "restaurant",
+    "contact:instagram": "https://www.instagram.com/7107restaurantcebu/",
+    "cuisine": "asian;french;italian;korean;american",
+    "name": "7107 restaurant",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "phone": "+63 967 204 0839"
+  }
+},
+{
+  "type": "node",
+  "id": 4795960629,
+  "lat": 10.3153767,
+  "lon": 123.9655084,
+  "tags": {
+    "addr:postcode": "6015",
+    "amenity": "restaurant",
+    "name": "Maskara",
+    "name:en": "Maskara"
+  }
+},
+{
+  "type": "node",
+  "id": 4875122822,
+  "lat": 10.3077467,
+  "lon": 124.0142431,
+  "tags": {
+    "amenity": "restaurant",
+    "check_date": "2025-12-10",
+    "name": "Choobi Choobi",
+    "name:en": "Choobi Choobi"
+  }
+},
+{
+  "type": "node",
+  "id": 4931758724,
+  "lat": 10.2840997,
+  "lon": 123.9946102,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Tops grill",
+    "name:en": "Tops grill"
+  }
+},
+{
+  "type": "node",
+  "id": 4931760821,
+  "lat": 10.2910512,
+  "lon": 123.9985243,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Gold mango grill",
+    "name:en": "Gold mango grill"
+  }
+},
+{
+  "type": "node",
+  "id": 4931760822,
+  "lat": 10.2828935,
+  "lon": 123.9933233,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Golden gate",
+    "name:en": "Golden gate"
+  }
+},
+{
+  "type": "node",
+  "id": 4942410127,
+  "lat": 10.3165432,
+  "lon": 123.9788073,
+  "tags": {
+    "addr:housename": "Mactan–Cebu International Airport Terminal 1",
+    "amenity": "restaurant",
+    "name": "Cafe Cesario",
+    "name:en": "Cafe Cesario"
+  }
+},
+{
+  "type": "node",
+  "id": 4942416326,
+  "lat": 10.3165250,
+  "lon": 123.9792825,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "Starbucks",
+    "brand:wikidata": "Q37158",
+    "brand:wikipedia": "en:Starbucks",
+    "cuisine": "coffee_shop",
+    "name": "Starbucks",
+    "official_name": "Starbucks Coffee",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4942416423,
+  "lat": 10.3164773,
+  "lon": 123.9798478,
+  "tags": {
+    "addr:housename": "Mactan–Cebu International Airport Terminal 1",
+    "amenity": "cafe",
+    "brand": "Seattle's Best Coffee",
+    "brand:wikidata": "Q766329",
+    "brand:wikipedia": "en:Seattle's Best Coffee",
+    "cuisine": "coffee_shop",
+    "name": "Seattle's Best Coffee",
+    "name:en": "Seattle's Best Coffee",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5015701822,
+  "lat": 10.2836409,
+  "lon": 123.9943326,
+  "tags": {
+    "addr:postcode": "6015",
+    "addr:street": "Mactan Circumferential Road",
+    "amenity": "cafe",
+    "name": "Mango Dessert Cafe"
+  }
+},
+{
+  "type": "node",
+  "id": 5015704721,
+  "lat": 10.2837520,
+  "lon": 123.9944521,
+  "tags": {
+    "addr:postcode": "6015",
+    "addr:street": "Mactan Circumferential Road",
+    "amenity": "cafe",
+    "internet_access": "wlan",
+    "name": "Cafe Rico"
+  }
+},
+{
+  "type": "node",
+  "id": 5015710922,
+  "lat": 10.2838180,
+  "lon": 123.9943225,
+  "tags": {
+    "addr:postcode": "6015",
+    "addr:street": "Mactan Circumferential Road",
+    "amenity": "cafe",
+    "name": "Cafe Cukcuk"
+  }
+},
+{
+  "type": "node",
+  "id": 5050038531,
+  "lat": 10.3197173,
+  "lon": 123.9810490,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Skyway & Tambaya Eatery"
+  }
+},
+{
+  "type": "node",
+  "id": 5209810178,
+  "lat": 10.3112420,
+  "lon": 124.0146824,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Sutokil Seafood & Souvenir Shops"
+  }
+},
+{
+  "type": "node",
+  "id": 5335929021,
+  "lat": 10.3233926,
+  "lon": 123.9729013,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Scape Skydeck"
+  }
+},
+{
+  "type": "node",
+  "id": 5335954621,
+  "lat": 10.3261566,
+  "lon": 123.9761317,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "CookPub Korean Bistro"
+  }
+},
+{
+  "type": "node",
+  "id": 5404703725,
+  "lat": 10.3132534,
+  "lon": 123.9895960,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "barbecue",
+    "name": "Joaquin Runway View Grill"
+  }
+},
+{
+  "type": "node",
+  "id": 5479214449,
+  "lat": 10.2848621,
+  "lon": 123.9683825,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Cafe Engelberg"
+  }
+},
+{
+  "type": "node",
+  "id": 5479214624,
+  "lat": 10.2849624,
+  "lon": 123.9685086,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Double Dough Tango Pizzeria"
+  }
+},
+{
+  "type": "node",
+  "id": 5479214626,
+  "lat": 10.2850680,
+  "lon": 123.9686561,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Cafe Cherokawa"
+  }
+},
+{
+  "type": "node",
+  "id": 5489951221,
+  "lat": 10.3248244,
+  "lon": 123.9773896,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Coffee Way"
+  }
+},
+{
+  "type": "node",
+  "id": 5491237356,
+  "lat": 10.3116273,
+  "lon": 124.0230047,
+  "tags": {
+    "addr:postcode": "6015",
+    "addr:street": "Punta Engaño Road",
+    "amenity": "restaurant",
+    "cuisine": "filipino",
+    "name": "Fiesta Bay Seafood Restaurant",
+    "opening_hours": "Mo-Su 11:30-22:00",
+    "phone": "+63 32 236 0897",
+    "website": "https://fiestabayrestaurant.business.site/"
+  }
+},
+{
+  "type": "node",
+  "id": 5515499902,
+  "lat": 10.3095650,
+  "lon": 123.9592043,
+  "tags": {
+    "addr:city": "Lapu-Lapu",
+    "addr:postcode": "6015",
+    "addr:street": "Candelario K. Guba Street",
+    "amenity": "restaurant",
+    "diet:vegan": "only",
+    "name": "Vegan Iligan"
+  }
+},
+{
+  "type": "node",
+  "id": 5551491921,
+  "lat": 10.3147021,
+  "lon": 124.0269811,
+  "tags": {
+    "addr:postcode": "6015",
+    "addr:street": "Punta Engaño Road",
+    "internet_access": "wlan",
+    "name": "Chateau by the Sea",
+    "name:en": "Chateau By The Sea",
+    "opening_hours": "24/7",
+    "phone": "+63 32 505 7701",
+    "tourism": "hotel",
+    "website": "http://chateaubythesea.ph/cbts/"
+  }
+},
+{
+  "type": "node",
+  "id": 5554052918,
+  "lat": 10.2940731,
+  "lon": 123.9454747,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Sheriff's Grill"
+  }
+},
+{
+  "type": "node",
+  "id": 5554054465,
+  "lat": 10.2926483,
+  "lon": 123.9453161,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Calda Pizza"
+  }
+},
+{
+  "type": "node",
+  "id": 5563196403,
+  "lat": 10.2646317,
+  "lon": 123.9819698,
+  "tags": {
+    "name": "Haruhay Dream Resort",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 5563196946,
+  "lat": 10.2645557,
+  "lon": 123.9818478,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Haruhay Restaurant"
+  }
+},
+{
+  "type": "node",
+  "id": 5699118621,
+  "lat": 10.3260489,
+  "lon": 123.9776883,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Bella's Bites"
+  }
+},
+{
+  "type": "node",
+  "id": 5702385629,
+  "lat": 10.3077252,
+  "lon": 124.0122717,
+  "tags": {
+    "addr:housename": "Two World Center",
+    "addr:street": "Newtown Boulevard",
+    "amenity": "cafe",
+    "name": "Civet Coffee",
+    "opening_hours": "Mo-Su 07:00-00:00",
+    "outdoor_seating": "yes",
+    "toilets": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5793397653,
+  "lat": 10.3125142,
+  "lon": 123.9761739,
+  "tags": {
+    "access": "customers",
+    "amenity": "cafe",
+    "brand": "The Coffee Bean & Tea Leaf",
+    "brand:wikidata": "Q1141384",
+    "brand:wikipedia": "en:The Coffee Bean & Tea Leaf",
+    "check_date": "2026-06-26",
+    "cuisine": "coffee_shop",
+    "level": "2",
+    "level:ref": "Departures",
+    "name": "The Coffee Bean & Tea Leaf",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5903473391,
+  "lat": 10.2949012,
+  "lon": 123.9990021,
+  "tags": {
+    "addr:street": "Mactan Circumferential Road",
+    "amenity": "restaurant",
+    "name": "Sea & Blue Jumbo",
+    "name:de": "Meeresfrüchte Restaurant",
+    "name:en": "Sea & Blue Jumbo"
+  }
+},
+{
+  "type": "node",
+  "id": 5907483589,
+  "lat": 10.3040427,
+  "lon": 124.0072487,
+  "tags": {
+    "addr:street": "Mactan Circumferential Road",
+    "amenity": "restaurant",
+    "cuisine": "korean;barbecue",
+    "description:de": "Koreanisches BBQ",
+    "name": "Mactchan"
+  }
+},
+{
+  "type": "node",
+  "id": 6178628385,
+  "lat": 10.3232482,
+  "lon": 123.9786880,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Chika-an"
+  }
+},
+{
+  "type": "node",
+  "id": 6474128787,
+  "lat": 10.3158388,
+  "lon": 123.9781330,
+  "tags": {
+    "addr:floor": "B",
+    "addr:housename": "Mactan–Cebu International Airport Terminal 1",
+    "amenity": "cafe",
+    "check_date": "2025-12-12",
+    "internet_access": "no",
+    "level": "-1",
+    "name": "Bo’s Coffee",
+    "opening_hours": "Mo-Th,Sa-Su 00:00-24:00; Fr 06:00-24:00",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 6580687587,
+  "lat": 10.3133341,
+  "lon": 123.9770300,
+  "tags": {
+    "access": "customers",
+    "amenity": "restaurant",
+    "brand": "Bonchon Chicken",
+    "brand:wikidata": "Q4941248",
+    "check_date": "2026-06-26",
+    "cuisine": "chicken;korean;sushi",
+    "level": "2",
+    "level:ref": "Departures",
+    "name": "Bonchon Chicken"
+  }
+},
+{
+  "type": "node",
+  "id": 6773681685,
+  "lat": 10.2571778,
+  "lon": 123.9694611,
+  "tags": {
+    "addr:housenumber": "6015",
+    "addr:street": "Green one hotel road",
+    "name": "Green One Hotel Mactan",
+    "name:ja": "グリーンワンホテル",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 7153331386,
+  "lat": 10.2784044,
+  "lon": 123.9927794,
+  "tags": {
+    "name": "Alfhiem hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 7190824785,
+  "lat": 10.2841940,
+  "lon": 123.9948931,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "spanish;tapas;seafood",
+    "name": "A Mesa"
+  }
+},
+{
+  "type": "node",
+  "id": 7234860958,
+  "lat": 10.2980093,
+  "lon": 123.9640051,
+  "tags": {
+    "addr:housename": "City Time Square - Mactan",
+    "amenity": "cafe",
+    "brand": "Tom N Toms",
+    "brand:en": "Tom N Toms",
+    "brand:ko": "탐앤탐스",
+    "brand:wikidata": "Q18142418",
+    "cuisine": "coffee_shop;pretzel;smoothie;tea;bread",
+    "internet_access": "wlan",
+    "level": "0",
+    "name": "Tom N Toms",
+    "name:en": "Tom N Toms",
+    "name:ko": "탐앤탐스",
+    "opening_hours": "24/7",
+    "outdoor_seating": "no",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7234860959,
+  "lat": 10.3022717,
+  "lon": 123.9624075,
+  "tags": {
+    "air_conditioning": "yes",
+    "amenity": "cafe",
+    "cuisine": "coffee_shop",
+    "internet_access": "wlan",
+    "level": "0",
+    "name": "Bo's Coffee",
+    "outdoor_seating": "yes",
+    "toilets": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7235013616,
+  "lat": 10.2997385,
+  "lon": 123.9786710,
+  "tags": {
+    "amenity": "cafe",
+    "cuisine": "coffee_shop",
+    "internet_access": "wlan",
+    "name": "Coffee Hub",
+    "outdoor_seating": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 8185582909,
+  "lat": 10.2795455,
+  "lon": 123.9883352,
+  "tags": {
+    "addr:city": "Lapu-Lapu",
+    "addr:postcode": "6015",
+    "addr:street": "Mactan Circumferential Road",
+    "amenity": "restaurant",
+    "cuisine": "pizza;burger;pies;sausage_rolls;wraps;frappe;milkshake;alcohol",
+    "diet:non-vegetarian": "yes",
+    "name": "Unkle Crumbs",
+    "opening_hours": "Mo-Su 10:00-21:30"
+  }
+},
+{
+  "type": "node",
+  "id": 8202073258,
+  "lat": 10.2814814,
+  "lon": 123.9690101,
+  "tags": {
+    "addr:city": "Lapu-Lapu City, Cebu",
+    "addr:postcode": "6015",
+    "addr:street": "San Jose de Nzareno St., Collinwood Subdivision",
+    "amenity": "cafe",
+    "cuisine": "cake",
+    "name": "Lapu-Lapu Cebu Cakes",
+    "website": "https://www.facebook.com/lapulapucebucakes"
+  }
+},
+{
+  "type": "node",
+  "id": 8205341707,
+  "lat": 10.2846155,
+  "lon": 123.9681856,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "chicken;wings",
+    "name": "Wingsylicious",
+    "phone": "09151059509"
+  }
+},
+{
+  "type": "node",
+  "id": 8285695117,
+  "lat": 10.3109927,
+  "lon": 124.0186062,
+  "tags": {
+    "addr:housename": "The Promenade Mactan",
+    "amenity": "cafe",
+    "brand": "Tom N Toms",
+    "brand:en": "Tom N Toms",
+    "brand:ko": "탐앤탐스",
+    "brand:wikidata": "Q18142418",
+    "brand:wikipedia": "en:Tom N Toms",
+    "cuisine": "coffee_shop;pretzel;smoothie;tea;bread",
+    "name": "Tom N Toms",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 8285695717,
+  "lat": 10.3110286,
+  "lon": 124.0188136,
+  "tags": {
+    "addr:housename": "The Promenade Mactan",
+    "amenity": "restaurant",
+    "name": "32 Italian Deli & Kitchen"
+  }
+},
+{
+  "type": "node",
+  "id": 8286635417,
+  "lat": 10.3105835,
+  "lon": 124.0232900,
+  "tags": {
+    "name": "The MARK's resort",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 8421931718,
+  "lat": 10.3159787,
+  "lon": 123.9606382,
+  "tags": {
+    "name": "Rielt maritime",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 8863092396,
+  "lat": 10.2984313,
+  "lon": 123.9639257,
+  "tags": {
+    "addr:housename": "City Time Square - Mactan",
+    "air_conditioning": "yes",
+    "amenity": "cafe",
+    "cuisine": "bubble_tea",
+    "internet_access": "yes",
+    "level": "0",
+    "name": "Dakasi City Time Square Mactan",
+    "opening_hours": "Mo-Su 10:00-21:00",
+    "outdoor_seating": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 10149226342,
+  "lat": 10.3157232,
+  "lon": 123.9782547,
+  "tags": {
+    "addr:housename": "Mactan–Cebu International Airport Terminal 1",
+    "amenity": "restaurant",
+    "check_date": "2025-12-12",
+    "name": "Casa Verde"
+  }
+},
+{
+  "type": "node",
+  "id": 10215973976,
+  "lat": 10.2628877,
+  "lon": 123.9839114,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Palermo Restaurant"
+  }
+},
+{
+  "type": "node",
+  "id": 10223217332,
+  "lat": 10.2989101,
+  "lon": 123.9636917,
+  "tags": {
+    "addr:housename": "City Time Square - Mactan",
+    "amenity": "restaurant",
+    "description": "Seafood Restaurant",
+    "name": "Juan's Seafood House"
+  }
+},
+{
+  "type": "node",
+  "id": 10783825005,
+  "lat": 10.3063952,
+  "lon": 124.0091706,
+  "tags": {
+    "addr:city": "Lapu-Lapu City",
+    "addr:postcode": "6015",
+    "addr:street": "Ibapu Mactan",
+    "name": "Very Good House",
+    "phone": "+63917 320 0450",
+    "tourism": "hotel",
+    "website": "https://very-good-pension-house.business.site/"
+  }
+},
+{
+  "type": "node",
+  "id": 10825605248,
+  "lat": 10.2882190,
+  "lon": 123.9681423,
+  "tags": {
+    "addr:city": "Lapu-Lapu",
+    "addr:street": "Basak - Marigondon Road",
+    "amenity": "cafe",
+    "cuisine": "bubble_tea",
+    "name": "HaDili Cafe",
+    "phone": "+639081604101"
+  }
+},
+{
+  "type": "node",
+  "id": 10825642096,
+  "lat": 10.2872927,
+  "lon": 123.9445083,
+  "tags": {
+    "addr:street": "Tiangge Road",
+    "amenity": "cafe",
+    "name": "#coffee break",
+    "opening_hours": "Mo-Su 12:00-21:00"
+  }
+},
+{
+  "type": "node",
+  "id": 10828071037,
+  "lat": 10.2975958,
+  "lon": 123.9810193,
+  "tags": {
+    "addr:city": "Lapu-Lapu",
+    "addr:postcode": "6015",
+    "addr:street": "Pajac - Maribago Road",
+    "amenity": "restaurant",
+    "name": "Chef Ro-J Cuisine",
+    "phone": "+63 945 580 9958",
+    "website": "https://chef-ro-j-cuisine.business.site/"
+  }
+},
+{
+  "type": "node",
+  "id": 10836140976,
+  "lat": 10.3071541,
+  "lon": 124.0122382,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "barbecue",
+    "facebook": "https://www.facebook.com/imongslechoncmactanbranch/",
+    "name": "Imong's Lechon",
+    "phone": "+639173273598"
+  }
+},
+{
+  "type": "node",
+  "id": 10836171646,
+  "lat": 10.3023061,
+  "lon": 123.9623761,
+  "tags": {
+    "amenity": "cafe",
+    "name": "10 Dove Street",
+    "opening_hours": "Mo-Su 09:00-22:00"
+  }
+},
+{
+  "type": "node",
+  "id": 10836179788,
+  "lat": 10.3015976,
+  "lon": 123.9625826,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Sinangag station"
+  }
+},
+{
+  "type": "node",
+  "id": 10836188145,
+  "lat": 10.3025355,
+  "lon": 123.9612845,
+  "tags": {
+    "amenity": "restaurant",
+    "check_date": "2025-05-06",
+    "name": "Chikaan"
+  }
+},
+{
+  "type": "node",
+  "id": 10836201561,
+  "lat": 10.3027139,
+  "lon": 123.9615667,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "zubu chon"
+  }
+},
+{
+  "type": "node",
+  "id": 10836201562,
+  "lat": 10.3024267,
+  "lon": 123.9612398,
+  "tags": {
+    "amenity": "cafe",
+    "fixme": "location",
+    "name": "Workplace Cafe"
+  }
+},
+{
+  "type": "node",
+  "id": 10836201563,
+  "lat": 10.3017040,
+  "lon": 123.9624809,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "filipino",
+    "name": "Cole's Cansi"
+  }
+},
+{
+  "type": "node",
+  "id": 10836201571,
+  "lat": 10.3021943,
+  "lon": 123.9615539,
+  "tags": {
+    "amenity": "cafe",
+    "cuisine": "bubble_tea",
+    "name": "Bubble Tea Station"
+  }
+},
+{
+  "type": "node",
+  "id": 10836214830,
+  "lat": 10.3025130,
+  "lon": 123.9615894,
+  "tags": {
+    "amenity": "restaurant",
+    "check_date": "2025-05-06",
+    "name": "Choobi-Choobi"
+  }
+},
+{
+  "type": "node",
+  "id": 10847779674,
+  "lat": 10.3000650,
+  "lon": 123.9620898,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "leechon;filipino",
+    "email": "lerdslechon@gmail.com",
+    "facebook": "https://www.facebook.com/lerdslechonph",
+    "name": "Lerds Lechon",
+    "opening_hours": "Mo-Su 10:00-21:00"
+  }
+},
+{
+  "type": "node",
+  "id": 10892389551,
+  "lat": 10.3021250,
+  "lon": 123.9625513,
+  "tags": {
+    "amenity": "cafe",
+    "check_date": "2025-08-16",
+    "cuisine": "bubble_tea",
+    "name": "Cozy Hour",
+    "opening_hours": "Mo-Su 11:00-23:45",
+    "outdoor_seating": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10905176531,
+  "lat": 10.3239927,
+  "lon": 123.9727214,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Worth 8 Grill"
+  }
+},
+{
+  "type": "node",
+  "id": 10933509885,
+  "lat": 10.3074966,
+  "lon": 124.0092694,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Taste of Lucania",
+    "opening_hours": "Mo-Su 11:00-22:00"
+  }
+},
+{
+  "type": "node",
+  "id": 10933539680,
+  "lat": 10.3058073,
+  "lon": 124.0061674,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Steakhouse Casanta Secret Garden"
+  }
+},
+{
+  "type": "node",
+  "id": 11011206869,
+  "lat": 10.2961140,
+  "lon": 123.9649756,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "Bo's Coffee",
+    "brand:wikidata": "Q30591352",
+    "cuisine": "coffee_shop",
+    "name": "Bo's Coffee",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11011288103,
+  "lat": 10.2963836,
+  "lon": 123.9654492,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Eat all you can"
+  }
+},
+{
+  "type": "node",
+  "id": 11011288104,
+  "lat": 10.2964446,
+  "lon": 123.9653981,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "non's restaurant"
+  }
+},
+{
+  "type": "node",
+  "id": 11011294605,
+  "lat": 10.2965409,
+  "lon": 123.9653203,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Wingers Unlimited"
+  }
+},
+{
+  "type": "node",
+  "id": 11011294606,
+  "lat": 10.2966636,
+  "lon": 123.9652190,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "open republik"
+  }
+},
+{
+  "type": "node",
+  "id": 11011294607,
+  "lat": 10.2967452,
+  "lon": 123.9651487,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "japanese",
+    "name": "Wakamatsu Yakiniku"
+  }
+},
+{
+  "type": "node",
+  "id": 11011294608,
+  "lat": 10.2968102,
+  "lon": 123.9650859,
+  "tags": {
+    "amenity": "cafe",
+    "cuisine": "bubble_tea;ice_cream",
+    "name": "Koala Tea"
+  }
+},
+{
+  "type": "node",
+  "id": 11011294617,
+  "lat": 10.2966859,
+  "lon": 123.9647009,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Belcris"
+  }
+},
+{
+  "type": "node",
+  "id": 11011296292,
+  "lat": 10.2968509,
+  "lon": 123.9650540,
+  "tags": {
+    "amenity": "cafe",
+    "facebook": "https://www.facebook.com/sugarbuddies2023/",
+    "name": "Sugar Buddies",
+    "phone": "+63 956 740 2411"
+  }
+},
+{
+  "type": "node",
+  "id": 11011296295,
+  "lat": 10.2969029,
+  "lon": 123.9649655,
+  "tags": {
+    "amenity": "cafe",
+    "contact:facebook": "https://www.facebook.com/cafelibrewmtc/",
+    "cuisine": "bubble_tea;coffee",
+    "name": "Cafe Librew",
+    "phone": "+63 920 506 6101"
+  }
+},
+{
+  "type": "node",
+  "id": 11017724762,
+  "lat": 10.3069340,
+  "lon": 124.0099867,
+  "tags": {
+    "amenity": "cafe",
+    "facebook": "https://www.facebook.com/TopSilogDistrict",
+    "name": "Top Silog District: Silog and Halo-Halo Café",
+    "opening_hours": "24/7",
+    "phone": "+63 32 413 0248",
+    "website": "topsilogdistrict.blogspot.com"
+  }
+},
+{
+  "type": "node",
+  "id": 11017932215,
+  "lat": 10.2852651,
+  "lon": 123.9696549,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "barbecue;grill",
+    "name": "Joey BBQ & Grill3"
+  }
+},
+{
+  "type": "node",
+  "id": 11060763305,
+  "lat": 10.3259501,
+  "lon": 123.9761605,
+  "tags": {
+    "addr:street": "Manuel L. Quezon National Highway",
+    "amenity": "restaurant",
+    "cuisine": "seafood;barbecue;regional",
+    "name": "Gerry's Grill",
+    "name:ko": "게리스 그릴 - 막탄",
+    "opening_hours": "Su-Sa 09:00-22:00"
+  }
+},
+{
+  "type": "node",
+  "id": 11135028661,
+  "lat": 10.3078322,
+  "lon": 124.0133762,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "japanese",
+    "name": "Shikisai",
+    "opening_hours": "Mo-Su 11:30-21:30",
+    "phone": "+639156036571"
+  }
+},
+{
+  "type": "node",
+  "id": 11135039154,
+  "lat": 10.3076802,
+  "lon": 124.0144759,
+  "tags": {
+    "amenity": "cafe",
+    "cuisine": "bubble_tea",
+    "name": "Alishan"
+  }
+},
+{
+  "type": "node",
+  "id": 11135042778,
+  "lat": 10.3078042,
+  "lon": 124.0135927,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "Starbucks",
+    "brand:wikidata": "Q37158",
+    "cuisine": "coffee_shop",
+    "name": "Starbucks",
+    "official_name": "Starbucks Coffee",
+    "opening_hours": "Mo-Su 06:00-01:00",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11135042779,
+  "lat": 10.3076982,
+  "lon": 124.0142401,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "japanese;yakiniku",
+    "facebook": "https://www.facebook.com/kogiq",
+    "name": "Kogi-Q",
+    "opening_hours": "Mo-Su 10:00-21:00"
+  }
+},
+{
+  "type": "node",
+  "id": 11135063491,
+  "lat": 10.3076542,
+  "lon": 124.0145196,
+  "tags": {
+    "amenity": "restaurant",
+    "facebook": "https://www.facebook.com/profile.php?id=100065222154987",
+    "name": "Chicken & Beer",
+    "opening_hours": "Mo-Su 11:30-00:00",
+    "phone": "+63324953908"
+  }
+},
+{
+  "type": "node",
+  "id": 11472332169,
+  "lat": 10.2977864,
+  "lon": 123.9768374,
+  "tags": {
+    "air_conditioning": "yes",
+    "amenity": "cafe",
+    "name": "The not today cafe",
+    "outdoor_seating": "yes",
+    "toilets": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11510363871,
+  "lat": 10.3160694,
+  "lon": 123.9785543,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Leylam",
+    "opening_hours": "24/7"
+  }
+},
+{
+  "type": "node",
+  "id": 11520127194,
+  "lat": 10.2985946,
+  "lon": 123.9637127,
+  "tags": {
+    "addr:housename": "City Time Square - Mactan",
+    "amenity": "restaurant",
+    "branch": "Mactan Cebu",
+    "contact:facebook": "@KAYAKoreanBBQMactanCebu",
+    "cuisine": "korean",
+    "name": "Kaya",
+    "opening_hours": "Mo-Tu 12:00-23:00; Fr-Su 12:00-01:00"
+  }
+},
+{
+  "type": "node",
+  "id": 11520139364,
+  "lat": 10.2985566,
+  "lon": 123.9640559,
+  "tags": {
+    "addr:housename": "City Time Square - Mactan",
+    "amenity": "restaurant",
+    "contact:facebook": "@manimokocebu",
+    "cuisine": "korean",
+    "name": "Mani Mok-o",
+    "opening_hours": "Mo-Su 11:00-24:00"
+  }
+},
+{
+  "type": "node",
+  "id": 11526552426,
+  "lat": 10.3333891,
+  "lon": 124.0449119,
+  "tags": {
+    "contact:facebook": "http://www.facebook.com/ArterraDiscoveryBay",
+    "contact:twitter": "http://twitter.com/SotograndeGroup",
+    "email": "reservations@arterra.com.ph",
+    "internet_access": "yes",
+    "name": "Arterra Hotel and Resort",
+    "phone": "+63322364035",
+    "tourism": "hotel",
+    "website": "http://www.arterra.com.ph/en/"
+  }
+},
+{
+  "type": "node",
+  "id": 11836940151,
+  "lat": 10.2926725,
+  "lon": 123.9888430,
+  "tags": {
+    "addr:city": "Lapu-Lapu",
+    "addr:postcode": "6015",
+    "addr:province": "Cebu",
+    "addr:street": "Pajac - Maribago Road",
+    "amenity": "restaurant",
+    "email": "taverngourmet@gmail.com",
+    "facebook": "https://www.facebook.com/profile.php?id=100090080211129",
+    "name": "Gourmet Tavern",
+    "opening_hours": "Mo-Su 12:00-22:00",
+    "phone": "+639917995052"
+  }
+},
+{
+  "type": "node",
+  "id": 11901480423,
+  "lat": 10.3277696,
+  "lon": 123.9766227,
+  "tags": {
+    "addr:province": "Cebu",
+    "amenity": "cafe",
+    "contact:facebook": "https://www.facebook.com/people/Doppio-Coffee-Cebu-Yacht-Club",
+    "cuisine": "coffee_shop",
+    "email": "doppiocoffeeph@gmail.com",
+    "name": "Doppio Coffee- Cebu Yacht Club",
+    "outdoor_seating": "yes",
+    "phone": "+63 918 368 7900"
+  }
+},
+{
+  "type": "node",
+  "id": 12097629395,
+  "lat": 10.2585195,
+  "lon": 124.0390366,
+  "tags": {
+    "addr:city": "Lapu-Lapu",
+    "addr:postcode": "6015",
+    "addr:province": "Cebu",
+    "addr:street": "Entrance of San Vicente",
+    "amenity": "cafe",
+    "internet_access": "wlan",
+    "internet_access:fee": "yes",
+    "name": "RJC Cafe",
+    "opening_hours": "Mo-Su 09:00-21:00",
+    "outdoor_seating": "yes",
+    "phone": "+699155057818",
+    "website": "https://www.facebook.com/rjccafeofficial"
+  }
+},
+{
+  "type": "node",
+  "id": 12097629396,
+  "lat": 10.2579514,
+  "lon": 124.0359554,
+  "tags": {
+    "addr:city": "Lapu-Lapu",
+    "addr:district": "Olango Island",
+    "addr:neighbourhood": "San Vicente",
+    "addr:postcode": "6015",
+    "addr:province": "Cebu",
+    "addr:street": "Tagaytay to Looc Interior Road",
+    "email": "hadassahsbedandbreakfast@gmail.com",
+    "internet_access": "wlan",
+    "name": "Hadassah’s Place Bed and Breakfast",
+    "phone": "+639089517215",
+    "tourism": "hotel",
+    "website": "https://www.facebook.com/hadassahsbedandbreakfast"
+  }
+},
+{
+  "type": "node",
+  "id": 12097629397,
+  "lat": 10.2522787,
+  "lon": 124.0275101,
+  "tags": {
+    "addr:city": "Lapu-Lapu City",
+    "addr:district": "Olango Island",
+    "addr:neighbourhood": "San Vicente",
+    "addr:postcode": "6015",
+    "addr:province": "Cebu",
+    "addr:street": "Bascoral",
+    "email": "casablancabythesea2018@gmail.com",
+    "lifeguard": "yes",
+    "name": "Casa Blanca By The Sea",
+    "phone": "+639669800701",
+    "supervised": "yes",
+    "tourism": "hotel",
+    "website": "https://www.facebook.com/casablancabythesea"
+  }
+},
+{
+  "type": "node",
+  "id": 12161228701,
+  "lat": 10.3195325,
+  "lon": 123.9651675,
+  "tags": {
+    "addr:housenumber": "2. floor",
+    "addr:postcode": "6015",
+    "addr:street": "Manuel L. Quezon National Highway",
+    "name": "Amaris Bed & Breakfast",
+    "outdoor_seating": "no",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 12161433801,
+  "lat": 10.2822758,
+  "lon": 123.9990840,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Buko Seaside bar and Restaurant",
+    "outdoor_seating": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 12161580201,
+  "lat": 10.3049415,
+  "lon": 124.0045033,
+  "tags": {
+    "amenity": "cafe",
+    "check_date": "2026-04-05",
+    "check_date:opening_hours": "2026-03-06",
+    "contact:instagram": "nimobrew",
+    "cuisine": "coffee_shop;thai;ice_cream;cake;breakfast;regional;italian",
+    "internet_access": "wlan",
+    "name": "Nimo Brew",
+    "opening_hours": "Mo-Su 08:00-21:00",
+    "outdoor_seating": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12333578197,
+  "lat": 10.3025050,
+  "lon": 123.9620252,
+  "tags": {
+    "air_conditioning": "no",
+    "amenity": "cafe",
+    "check_date": "2024-11-12",
+    "cuisine": "coffee_shop",
+    "name": "Pickup Coffee",
+    "takeaway": "only",
+    "toilets": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 12337265050,
+  "lat": 10.3059069,
+  "lon": 123.9440321,
+  "tags": {
+    "addr:city": "Lapu-Lapu",
+    "addr:postcode": "6015",
+    "addr:province": "Cebu",
+    "addr:street": "Caltex Road",
+    "amenity": "cafe",
+    "cuisine": "coffee_shop",
+    "name": "Don Macchiatos Looc Lapu-Lapu"
+  }
+},
+{
+  "type": "node",
+  "id": 12430150940,
+  "lat": 10.3238233,
+  "lon": 123.9777416,
+  "tags": {
+    "addr:city": "Lapu-Lapu City",
+    "addr:province": "Cebu",
+    "addr:street": "Matumbo - Pusok Road",
+    "amenity": "restaurant",
+    "email": "lolamonica.bbq.house@gmail.com",
+    "name": "Lola Monica's BBQ House",
+    "phone": "+6332 3837363"
+  }
+},
+{
+  "type": "node",
+  "id": 12463222301,
+  "lat": 10.3181447,
+  "lon": 123.9627956,
+  "tags": {
+    "name": "Sempire inn",
+    "outdoor_seating": "no",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 12465297001,
+  "lat": 10.3231947,
+  "lon": 123.9717833,
+  "tags": {
+    "name": "DJT Hotel",
+    "outdoor_seating": "no",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 12468941901,
+  "lat": 10.3313590,
+  "lon": 123.9884727,
+  "tags": {
+    "addr:city": "Lapu-Lapu City",
+    "addr:district": "Ibo",
+    "addr:postcode": "6015",
+    "addr:province": "Cebu",
+    "amenity": "restaurant",
+    "contact:facebook": "https://www.facebook.com/CoolersDelightMainBranch/",
+    "cuisine": "filipino;pizza;fast_food",
+    "name": "Coolers Delight",
+    "outdoor_seating": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 12470996202,
+  "lat": 10.3283831,
+  "lon": 123.9762218,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Seafood Boil",
+    "outdoor_seating": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 12547889041,
+  "lat": 10.3174646,
+  "lon": 123.9622588,
+  "tags": {
+    "air_conditioning": "yes",
+    "amenity": "restaurant",
+    "check_date": "2025-02-01",
+    "cuisine": "japanese",
+    "level": "0",
+    "name": "Oishi Cebu",
+    "opening_hours": "11:00-14:30,17:00-22:30",
+    "phone": "0323412755"
+  }
+},
+{
+  "type": "node",
+  "id": 12585438301,
+  "lat": 10.3127389,
+  "lon": 123.9768618,
+  "tags": {
+    "amenity": "restaurant",
+    "check_date": "2026-06-26",
+    "cuisine": "japanese;ramen",
+    "level": "2",
+    "level:ref": "Departures",
+    "name": "Nippon Ramen"
+  }
+},
+{
+  "type": "node",
+  "id": 12762802207,
+  "lat": 10.3109525,
+  "lon": 123.9487843,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "JE Kimchi Eatery"
+  }
+},
+{
+  "type": "node",
+  "id": 12762802221,
+  "lat": 10.3114340,
+  "lon": 123.9483941,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Hermano's Tasteful Eatery"
+  }
+},
+{
+  "type": "node",
+  "id": 12762802227,
+  "lat": 10.3112546,
+  "lon": 123.9489550,
+  "tags": {
+    "amenity": "cafe",
+    "cuisine": "bubble_tea",
+    "name": "Rogue's Bubble Tea"
+  }
+},
+{
+  "type": "node",
+  "id": 12764346380,
+  "lat": 10.3106581,
+  "lon": 123.9492105,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Benyang Eatery"
+  }
+},
+{
+  "type": "node",
+  "id": 12764577265,
+  "lat": 10.3128767,
+  "lon": 123.9486110,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Basdako Cafe"
+  }
+},
+{
+  "type": "node",
+  "id": 12776333383,
+  "lat": 10.3078575,
+  "lon": 124.0199511,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Tides"
+  }
+},
+{
+  "type": "node",
+  "id": 12776333384,
+  "lat": 10.3080467,
+  "lon": 124.0200248,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "chinese",
+    "name": "Tea of Spring"
+  }
+},
+{
+  "type": "node",
+  "id": 12776333386,
+  "lat": 10.3076896,
+  "lon": 124.0215772,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "italian",
+    "name": "Acqua, Cucina Italiana"
+  }
+},
+{
+  "type": "node",
+  "id": 12776333388,
+  "lat": 10.3059684,
+  "lon": 124.0211608,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "seafood;grill",
+    "name": "Cowrie Cove Seafood Bar and Grill"
+  }
+},
+{
+  "type": "node",
+  "id": 12828858336,
+  "lat": 10.3148845,
+  "lon": 123.9782175,
+  "tags": {
+    "airside": "yes",
+    "amenity": "cafe",
+    "check_date": "2025-12-12",
+    "cuisine": "coffee_shop",
+    "level": "1",
+    "name": "illy cafe"
+  }
+},
+{
+  "type": "node",
+  "id": 12840674701,
+  "lat": 10.3231027,
+  "lon": 123.9786680,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "korean",
+    "name": "Myeonhdong24"
+  }
+},
+{
+  "type": "node",
+  "id": 12840674901,
+  "lat": 10.3236744,
+  "lon": 123.9782408,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Labtingaw",
+    "opening_hours": "24/7"
+  }
+},
+{
+  "type": "node",
+  "id": 13086219341,
+  "lat": 10.3198798,
+  "lon": 123.9661498,
+  "tags": {
+    "air_conditioning": "no",
+    "amenity": "restaurant",
+    "check_date": "2025-08-16",
+    "cuisine": "ramen",
+    "name": "Kanto Street Ramen",
+    "outdoor_seating": "sidewalk",
+    "payment:cash": "yes",
+    "payment:gcash": "yes",
+    "takeaway": "yes",
+    "toilets": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 13086219343,
+  "lat": 10.3019847,
+  "lon": 123.9625060,
+  "tags": {
+    "air_conditioning": "no",
+    "amenity": "restaurant",
+    "check_date": "2025-08-16",
+    "cuisine": "ramen",
+    "name": "Sugoi",
+    "outdoor_seating": "Sidewalk"
+  }
+},
+{
+  "type": "node",
+  "id": 13255668104,
+  "lat": 10.3064399,
+  "lon": 124.0160707,
+  "tags": {
+    "addr:housenumber": "A1-A3",
+    "addr:postcode": "8248+GG",
+    "addr:street": "Newtown Boulevard",
+    "amenity": "restaurant",
+    "cuisine": "burger",
+    "name": "Street Burger by Gordon Ramsay",
+    "opening_hours": "Mo-Su 11:30-22:30",
+    "website": "https://gordonramsayrestaurants.com.ph/"
+  }
+},
+{
+  "type": "node",
+  "id": 13340499101,
+  "lat": 10.2968414,
+  "lon": 124.0145693,
+  "tags": {
+    "amenity": "restaurant",
+    "check_date": "2026-08-09",
+    "check_date:opening_hours": "2026-08-09",
+    "cuisine": "spanish",
+    "name": "Enye by Chele Gonzalez",
+    "opening_hours": "Mo-Fr 18:00-22:00"
+  }
+},
+{
+  "type": "node",
+  "id": 13366348118,
+  "lat": 10.3075049,
+  "lon": 124.0147292,
+  "tags": {
+    "amenity": "restaurant",
+    "check_date": "2025-12-10",
+    "cuisine": "korean",
+    "name": "Korea on the Plate"
+  }
+},
+{
+  "type": "node",
+  "id": 13366457958,
+  "lat": 10.2642093,
+  "lon": 124.0494474,
+  "tags": {
+    "air_conditioning": "no",
+    "amenity": "restaurant",
+    "bar": "no",
+    "brewery": "no",
+    "check_date": "2025-12-10",
+    "cuisine": "regional",
+    "internet_access": "no",
+    "name": "Tagpuan",
+    "outdoor_seating": "yes",
+    "payment:cards": "no",
+    "payment:cash": "yes",
+    "payment:credit_cards": "no",
+    "payment:debit_cards": "no",
+    "restaurant": "eatery",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 13371059084,
+  "lat": 10.3104645,
+  "lon": 124.0220889,
+  "tags": {
+    "addr:street": "Punta Engaño Road",
+    "air_conditioning": "yes",
+    "amenity": "restaurant",
+    "award:michelin:selected": "2026",
+    "bar": "no",
+    "cuisine": "international;regional",
+    "level": "1",
+    "name": "Coco",
+    "opening_hours": "11:00-22:00",
+    "operator": "Pnk Coconutt Restaurant",
+    "outdoor_seating": "yes",
+    "payment:cash": "yes",
+    "payment:credit_cards": "no",
+    "payment:debit_cards": "no",
+    "reservation": "recommended",
+    "toilets": "separate",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 13371305844,
+  "lat": 10.3158099,
+  "lon": 123.9783574,
+  "tags": {
+    "amenity": "restaurant",
+    "check_date": "2025-12-12",
+    "cuisine": "ramen",
+    "name": "Nippon Ramen"
+  }
+},
+{
+  "type": "node",
+  "id": 13371590553,
+  "lat": 10.3140698,
+  "lon": 123.9757041,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Coffee Bay"
+  }
+},
+{
+  "type": "node",
+  "id": 13371601820,
+  "lat": 10.3143026,
+  "lon": 123.9754905,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "american",
+    "name": "Ribshack",
+    "panoramax": "2aae6287-2103-4940-990d-15d582edf7d5"
+  }
+},
+{
+  "type": "node",
+  "id": 13468392501,
+  "lat": 10.3002961,
+  "lon": 124.0156596,
+  "tags": {
+    "internet_access": "wlan",
+    "name": "Soto Grande Hotel & Resort",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 13523208802,
+  "lat": 10.3086120,
+  "lon": 124.0109862,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "filipino",
+    "name": "Kusina ni Master",
+    "opening_hours": "Mo-Su 11:00-21:00"
+  }
+},
+{
+  "type": "node",
+  "id": 13523208803,
+  "lat": 10.2988565,
+  "lon": 124.0155932,
+  "tags": {
+    "amenity": "restaurant",
+    "check_date": "2026-07-29",
+    "check_date:opening_hours": "2026-07-29",
+    "cuisine": "italian",
+    "name": "SPIAGGIA",
+    "opening_hours": "Th-Su 17:00-00:00"
+  }
+},
+{
+  "type": "node",
+  "id": 13531878001,
+  "lat": 10.3133957,
+  "lon": 123.9493982,
+  "tags": {
+    "addr:postcode": "6015",
+    "addr:street": "Bartolome Mangubat Dimataga Street",
+    "amenity": "restaurant",
+    "cuisine": "burger;pasta",
+    "name": "LS Burger",
+    "opening_hours": "Mo-Su 11:00-21:00",
+    "phone": "0929 165 4343"
+  }
+},
+{
+  "type": "node",
+  "id": 13540726001,
+  "lat": 10.3074137,
+  "lon": 124.0094569,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "japanese",
+    "name": "CUMO",
+    "opening_hours": "Mo-Su 11:00-21:00"
+  }
+},
+{
+  "type": "node",
+  "id": 13569547037,
+  "lat": 10.3263328,
+  "lon": 123.9787711,
+  "tags": {
+    "brand": "Marriott",
+    "brand:wikidata": "Q3918608",
+    "name": "Fairfield by Marriott Cebu Mactan",
+    "rooms": "196",
+    "tourism": "hotel",
+    "website": "https://www.marriott.com/en-us/hotels/cebfi-fairfield-cebu-mactan/overview/"
+  }
+},
+{
+  "type": "node",
+  "id": 13605107852,
+  "lat": 10.2866787,
+  "lon": 123.9660905,
+  "tags": {
+    "air_conditioning": "yes",
+    "bar": "yes",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name": "Lapu Lapu Cottages and Restaurant",
+    "swimming_pool": "outdoor",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 13717418026,
+  "lat": 10.3078042,
+  "lon": 124.0139422,
+  "tags": {
+    "amenity": "cafe",
+    "cuisine": "coffee_shop;frozen_yogurt;cake;pastry",
+    "name": "Outings",
+    "opening_hours": "Mo-Th 06:30-00:00; Fr-Su 06:30-01:00",
+    "outdoor_seating": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 13915633886,
+  "lat": 10.2854095,
+  "lon": 123.9696570,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Hard Luck"
+  }
+},
+{
+  "type": "node",
+  "id": 13915633887,
+  "lat": 10.2854945,
+  "lon": 123.9697468,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Belgian Deli"
+  }
+},
+{
+  "type": "node",
+  "id": 13921300266,
+  "lat": 10.3134692,
+  "lon": 123.9767405,
+  "tags": {
+    "amenity": "restaurant",
+    "level": "2",
+    "level:ref": "Departures",
+    "name": "Asian Kitchen"
+  }
+},
+{
+  "type": "node",
+  "id": 13921418337,
+  "lat": 10.3135491,
+  "lon": 123.9759288,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Camden Food Co."
+  }
+},
+{
+  "type": "node",
+  "id": 13921575505,
+  "lat": 10.3129467,
+  "lon": 123.9760491,
+  "tags": {
+    "amenity": "restaurant",
+    "level": "2",
+    "level:ref": "Departures",
+    "name": "Ritazza Restaurant"
+  }
+},
+{
+  "type": "node",
+  "id": 13993306926,
+  "lat": 10.3275011,
+  "lon": 123.9761437,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Marina Garden Cafe"
+  }
+},
+{
+  "type": "node",
+  "id": 14093436501,
+  "lat": 10.2965841,
+  "lon": 124.0144339,
+  "tags": {
+    "amenity": "restaurant",
+    "internet_access": "wlan",
+    "name": "Saffron",
+    "opening_hours": "Mo-Su 06:30-22:00"
+  }
+},
+{
+  "type": "node",
+  "id": 14100156878,
+  "lat": 10.2864737,
+  "lon": 124.0018299,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "pizza",
+    "name": "Delfino's Pizzeria",
+    "opening_hours": "11:00-22:00"
+  }
+},
+{
+  "type": "node",
+  "id": 14100157203,
+  "lat": 10.2876528,
+  "lon": 123.9999648,
+  "tags": {
+    "amenity": "cafe",
+    "cuisine": "juice",
+    "name": "Amuma Juice Bar",
+    "opening_hours": "10:00-18:00",
+    "operator": "Bluewater Maribago Beach Resort"
+  }
+},
+{
+  "type": "node",
+  "id": 14102744401,
+  "lat": 10.3013269,
+  "lon": 124.0113383,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "filipino;korean;regional;seafood",
+    "name": "UncleJack",
+    "name:ko": "엉클잭하우스",
+    "opening_hours": "Mo-Su 10:00-22:00"
+  }
+},
+{
+  "type": "node",
+  "id": 14201289101,
+  "lat": 10.3302850,
+  "lon": 124.0393324,
+  "tags": {
+    "name": "Dusit Thani Mactan Cebu",
+    "tourism": "hotel",
+    "website": "https://www.dusit.com"
+  }
+},
+{
+  "type": "node",
+  "id": 14412276801,
+  "lat": 10.3023721,
+  "lon": 123.9608960,
+  "tags": {
+    "addr:postcode": "6015",
+    "addr:street": "Pajo-Basak-Marigondon Road",
+    "check_date": "2026-11-24",
+    "check_date:opening_hours": "2026-11-24",
+    "internet_access": "wlan",
+    "name": "Madison Suites Hotel",
+    "opening_hours": "24/7",
+    "phone": "+63 968 213 1560",
+    "tourism": "hotel",
+    "website": "https://madisonsuite.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 103252271,
+  "center": {
+    "lat": 10.2870958,
+    "lon": 124.0009879
+  },
+  "nodes": [
+    1192262574,
+    14093817802,
+    1192262581,
+    14093817793,
+    1192262582,
+    14093817795,
+    6231382651,
+    14096587596,
+    14096587597,
+    14093817794,
+    1192262584,
+    14093817800,
+    1192262586,
+    1192262587,
+    1192262596,
+    14093817796,
+    1192262597,
+    13204232886,
+    1192262600,
+    14096587600,
+    1192262574
+  ],
+  "tags": {
+    "amenity": "restaurant",
+    "breakfast:buffet": "06:00-10:00",
+    "building": "yes",
+    "cuisine": "filipino",
+    "dinner:buffet": "18:00-21:00",
+    "lunch:buffet": "11:30-14:00",
+    "name": "Allegro Restaurant",
+    "opening_hours": "24/7"
+  }
+},
+{
+  "type": "way",
+  "id": 103252272,
+  "center": {
+    "lat": 10.2857592,
+    "lon": 124.0017639
+  },
+  "nodes": [
+    792883168,
+    14121491328,
+    13201871239,
+    792883170,
+    14441413746,
+    1192262621,
+    1167625118,
+    14441413735,
+    1192262623,
+    14441413747,
+    1192262624,
+    14441413748,
+    1167625119,
+    14441413749,
+    792883167,
+    14441413750,
+    1157492297,
+    14093817522,
+    792883168
+  ],
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "tapas",
+    "name": "Oyster Bar",
+    "opening_hours": "10:00-22:00",
+    "source": "Bing"
+  }
+},
+{
+  "type": "way",
+  "id": 103252273,
+  "center": {
+    "lat": 10.2853986,
+    "lon": 124.0017797
+  },
+  "nodes": [
+    13201871245,
+    14121491305,
+    13201871238,
+    14121491306,
+    13201871244,
+    13201871242,
+    13201871241,
+    13201871240,
+    13201871243,
+    13201871246,
+    13201871247,
+    14098524713,
+    14098524712,
+    14098524711,
+    14098524714,
+    13201871245
+  ],
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "seafood",
+    "name": "The Cove",
+    "opening_hours": "11:00-14:00, 18:00-22:00",
+    "source": "Bing",
+    "stilts": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 309176220,
+  "center": {
+    "lat": 10.3169570,
+    "lon": 123.9782288
+  },
+  "nodes": [
+    3145083162,
+    3158774342,
+    3145083163,
+    3145083164,
+    3145083166,
+    3158774343,
+    3145083167,
+    3145083168,
+    3145083169,
+    3145083170,
+    3145083171,
+    3145083172,
+    3145083173,
+    3145083174,
+    3145083175,
+    3145083176,
+    3145083177,
+    3145083178,
+    3145083180,
+    7333893579,
+    3158774341,
+    3145083162
+  ],
+  "tags": {
+    "name": "Cebu Waterfront Airport Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 344635510,
+  "center": {
+    "lat": 10.2616907,
+    "lon": 123.9840799
+  },
+  "nodes": [
+    1150664949,
+    1150664948,
+    3513917626,
+    3513917621,
+    3513917620,
+    10215258949,
+    3513917623,
+    10215258950,
+    10215258955,
+    3513917631,
+    10215258952,
+    3513917636,
+    10215258951,
+    1150664949
+  ],
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Kiliminjaro Kafe"
+  }
+},
+{
+  "type": "way",
+  "id": 344635519,
+  "center": {
+    "lat": 10.2607146,
+    "lon": 123.9844259
+  },
+  "nodes": [
+    3513917261,
+    3513917259,
+    3513917267,
+    3513917269,
+    3513917261
+  ],
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Fiji Restaurant"
+  }
+},
+{
+  "type": "way",
+  "id": 344635529,
+  "center": {
+    "lat": 10.2628532,
+    "lon": 123.9830016
+  },
+  "nodes": [
+    3513917793,
+    3513917690,
+    3513917795,
+    3513917798,
+    3513917793
+  ],
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Route 66 Diner"
+  }
+},
+{
+  "type": "way",
+  "id": 363434330,
+  "center": {
+    "lat": 10.2740454,
+    "lon": 124.0728169
+  },
+  "nodes": [
+    3676019360,
+    3676019361,
+    3676019362,
+    3676019363,
+    3676019360
+  ],
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Romeo and Pecia's Restaurant"
+  }
+},
+{
+  "type": "way",
+  "id": 363434428,
+  "center": {
+    "lat": 10.2756692,
+    "lon": 124.0730773
+  },
+  "nodes": [
+    3676034536,
+    3676034537,
+    3676034538,
+    3676034539,
+    3676034536
+  ],
+  "tags": {
+    "amenity": "restaurant",
+    "building": "retail",
+    "building:levels": "2",
+    "cuisine": "regional;seafood",
+    "name": "Topie and Dinah's Restaurant",
+    "payment:cash": "yes",
+    "payment:qr_code": "yes",
+    "stilts": "yes",
+    "toilets": "separate",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 363434451,
+  "center": {
+    "lat": 10.2760965,
+    "lon": 124.0730544
+  },
+  "nodes": [
+    3676033734,
+    3676033735,
+    3676033736,
+    13368607491,
+    3676033734
+  ],
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes;retail",
+    "name": "Arnold & Candee Restaurant",
+    "stilts": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 363434470,
+  "center": {
+    "lat": 10.2767761,
+    "lon": 124.0732306
+  },
+  "nodes": [
+    3676034576,
+    3676034577,
+    3676034578,
+    3676034579,
+    3676034576
+  ],
+  "tags": {
+    "amenity": "restaurant",
+    "building": "retail",
+    "cuisine": "regional;seafood",
+    "name": "Efren & Gloria's Restaurant",
+    "stilts": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 407086566,
+  "center": {
+    "lat": 10.3216660,
+    "lon": 123.9676069
+  },
+  "nodes": [
+    4091239322,
+    4091239323,
+    4091239324,
+    4091239325,
+    4091239326,
+    4091239327,
+    4676215989,
+    4091239329,
+    4091239322
+  ],
+  "tags": {
+    "addr:street": "Manuel L. Quezon National Highway",
+    "building": "hotel",
+    "name": "Bellavista Hotel",
+    "name:en": "Bellavista Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 474949678,
+  "center": {
+    "lat": 10.3230816,
+    "lon": 123.9780890
+  },
+  "nodes": [
+    4687975154,
+    4687975151,
+    4687975152,
+    4687975153,
+    4687975154
+  ],
+  "tags": {
+    "building": "yes",
+    "name": "Days Inn Hotel",
+    "source:ph": "cfbate",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 574648760,
+  "center": {
+    "lat": 10.3060618,
+    "lon": 123.9601390
+  },
+  "nodes": [
+    5515499613,
+    5515499612,
+    5515499604,
+    5515499606,
+    355114207,
+    5515499605,
+    5515499607,
+    5515499608,
+    5515499603,
+    5515499610,
+    5515499609,
+    5515499611,
+    5515499613
+  ],
+  "tags": {
+    "building": "yes",
+    "name": "Crown Regency Hotel",
+    "source:ph": "cfbate",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 574648782,
+  "center": {
+    "lat": 10.3095343,
+    "lon": 123.9592353
+  },
+  "nodes": [
+    5515499901,
+    5515499900,
+    3066171735,
+    5515499898,
+    5515499897,
+    5515499899,
+    5515499901
+  ],
+  "tags": {
+    "building": "yes",
+    "contact:website": "https://expressinnph.com",
+    "name": "Express Inn",
+    "source": "survey",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 574666490,
+  "center": {
+    "lat": 10.3069958,
+    "lon": 124.0100871
+  },
+  "nodes": [
+    5515604268,
+    11017724766,
+    5515604267,
+    5515604266,
+    4173736305,
+    5515604268
+  ],
+  "tags": {
+    "addr:street": "M.L. Quezon National Highway",
+    "building": "yes",
+    "level": "5",
+    "name": "Hotel Sebastien",
+    "phone": "492-1970",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 665255416,
+  "center": {
+    "lat": 10.3056066,
+    "lon": 123.9597606
+  },
+  "nodes": [
+    6226667775,
+    6226667776,
+    6226667777,
+    6226667778,
+    6226667779,
+    6226667780,
+    6226667775
+  ],
+  "tags": {
+    "name": "Crown Regency Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 665725393,
+  "center": {
+    "lat": 10.2866865,
+    "lon": 123.9978359
+  },
+  "nodes": [
+    6231448111,
+    6231448112,
+    6231448113,
+    6231448114,
+    6231448111
+  ],
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "building_1": "restaurant",
+    "name": "HanaPot"
+  }
+},
+{
+  "type": "way",
+  "id": 665725498,
+  "center": {
+    "lat": 10.2863674,
+    "lon": 123.9982217
+  },
+  "nodes": [
+    6231450225,
+    6231450226,
+    6231450227,
+    6231450228,
+    6231450225
+  ],
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "asian",
+    "name": "Korean Restuarant"
+  }
+},
+{
+  "type": "way",
+  "id": 746826602,
+  "center": {
+    "lat": 10.3101845,
+    "lon": 123.9958134
+  },
+  "nodes": [
+    6988723674,
+    6988723675,
+    6988723676,
+    6988723677,
+    6988723674
+  ],
+  "tags": {
+    "name": "Anthurium Inn",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 893227801,
+  "center": {
+    "lat": 10.3288683,
+    "lon": 123.9769309
+  },
+  "nodes": [
+    8301888446,
+    8301888445,
+    8301888444,
+    8301888443,
+    8301888446
+  ],
+  "tags": {
+    "air_conditioning": "yes",
+    "amenity": "restaurant",
+    "branch": "Mactan",
+    "building": "yes",
+    "name": "Vué",
+    "payment:cash": "only",
+    "toilets": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 925940675,
+  "center": {
+    "lat": 10.3243880,
+    "lon": 123.9731780
+  },
+  "nodes": [
+    12272206912,
+    13077592837,
+    13077592831,
+    13077592832,
+    13077592833,
+    13077592838,
+    13077592834,
+    13077592835,
+    13077592836,
+    8592990812,
+    8592990813,
+    8592990810,
+    8592990811,
+    12272206912
+  ],
+  "tags": {
+    "addr:street": "Manuel L. Quezon National Highway",
+    "amenity": "cafe",
+    "branch": "Shell Pusok Cebu",
+    "brand": "Starbucks",
+    "brand:wikidata": "Q37158",
+    "building": "yes",
+    "cuisine": "coffee_shop",
+    "drive_through": "yes",
+    "name": "Starbucks",
+    "official_name": "Starbucks Coffee",
+    "opening_hours": "Mo-Su 06:00-00:00",
+    "outdoor_seating": "no",
+    "previously": "n12272206912",
+    "shop": "coffee",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 925942434,
+  "center": {
+    "lat": 10.3175520,
+    "lon": 123.9621606
+  },
+  "nodes": [
+    8592974772,
+    8592974773,
+    8592974774,
+    8592974775,
+    8592974772
+  ],
+  "tags": {
+    "building": "yes",
+    "building:levels": "5",
+    "name": "Ace Penzionne",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 925942435,
+  "center": {
+    "lat": 10.3173942,
+    "lon": 123.9619962
+  },
+  "nodes": [
+    8592974776,
+    8592974777,
+    8592974778,
+    8592974779,
+    8592974776
+  ],
+  "tags": {
+    "building": "yes",
+    "building:levels": "5",
+    "name": "Mactan Pension House",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 1163510005,
+  "center": {
+    "lat": 10.3002007,
+    "lon": 123.9618967
+  },
+  "nodes": [
+    10820727160,
+    10820727161,
+    10847786879,
+    10820727162,
+    10820727163,
+    10820727160
+  ],
+  "tags": {
+    "addr:street": "Maximo V. Patalinjug, Jr. Avenue",
+    "building": "yes",
+    "building:levels": "7",
+    "contact:email": "reservation@theappletonhotel.com",
+    "contact:facebook": "https://www.facebook.com/AppletonBoutiqueHotel/",
+    "internet_access": "yes",
+    "name": "Appleton Boutique Hotel Cebu",
+    "phone": "+63325208888",
+    "tourism": "hotel",
+    "website": "http://appletonhotel.strikingly.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 1189974236,
+  "center": {
+    "lat": 10.3061624,
+    "lon": 124.0160183
+  },
+  "nodes": [
+    11049316007,
+    11049316008,
+    11049316009,
+    11049316010,
+    11049316011,
+    11049316012,
+    11049316007
+  ],
+  "tags": {
+    "bar": "yes",
+    "building": "yes",
+    "building:levels": "20",
+    "contact:instagram": "megaworldhotelsandresorts",
+    "email": "info@belmontmactan.com.ph",
+    "facebook": "belmontmactan",
+    "fitness_station": "yes",
+    "internet_access": "yes",
+    "name": "Belmont Hotel",
+    "phone": "+639175211265",
+    "rooms": "550",
+    "swimming_pool": "yes",
+    "tourism": "hotel",
+    "website": "https://www.belmontmactan.com.ph/",
+    "website:booking": "https://simplebooking.astonhotelsinternational.com/ibe/hotelbooking/search?hid=8555&lang=en"
+  }
+},
+{
+  "type": "way",
+  "id": 1189974237,
+  "center": {
+    "lat": 10.3064723,
+    "lon": 124.0155877
+  },
+  "nodes": [
+    11049316013,
+    11049316014,
+    11049316015,
+    11049316016,
+    11049316017,
+    11049316018,
+    11049316019,
+    11049316020,
+    11049316013
+  ],
+  "tags": {
+    "bar": "yes",
+    "brand": "Savoy Hotel",
+    "building": "yes",
+    "building:levels": "18",
+    "contact:booking": "reserve@savoymactan.com",
+    "contact:facebook": "@savoymactannewtown",
+    "email": "info@savoymactan.com",
+    "fitness_station": "yes",
+    "internet_access": "yes",
+    "name": "Savoy Hotel Mactan",
+    "pets_allowed": "yes",
+    "phone": "+63324944000",
+    "rooms": "547",
+    "swimming_pool": "yes",
+    "tourism": "hotel",
+    "website": "https://www.savoyhotelmactan.com.ph/"
+  }
+},
+{
+  "type": "way",
+  "id": 1328961010,
+  "center": {
+    "lat": 10.3128466,
+    "lon": 123.9579006
+  },
+  "nodes": [
+    12295007489,
+    12295007488,
+    12295007487,
+    12295007486,
+    12295007489
+  ],
+  "tags": {
+    "addr:street": "U.A. Ybañez Street",
+    "name": "Chambre Hotel Mactan",
+    "name:en": "Chambre Hotel Mactan",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 1378389101,
+  "center": {
+    "lat": 10.3115234,
+    "lon": 123.9483115
+  },
+  "nodes": [
+    12762756774,
+    12762756775,
+    12762756776,
+    12762756777,
+    12762756774
+  ],
+  "tags": {
+    "amenity": "restaurant",
+    "building": "commercial",
+    "cuisine": "asian",
+    "name": "Lumpia ni Senyang"
+  }
+},
+{
+  "type": "way",
+  "id": 1378473552,
+  "center": {
+    "lat": 10.3138194,
+    "lon": 123.9503430
+  },
+  "nodes": [
+    12764577272,
+    12764577273,
+    12764577274,
+    12764577275,
+    12764577276,
+    12764577277,
+    12764577272
+  ],
+  "tags": {
+    "building": "yes",
+    "name": "Seacoast Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 1378822095,
+  "center": {
+    "lat": 10.3113239,
+    "lon": 123.9516990
+  },
+  "nodes": [
+    12767625266,
+    12767625267,
+    12767625268,
+    3708811604,
+    12767625269,
+    12767625266
+  ],
+  "tags": {
+    "addr:city": "Lapu-lapu",
+    "addr:street": "G. Y. Dela Serna Street",
+    "building": "hotel",
+    "contact:facebook": "@gvhotels",
+    "email": "talktous@gbhotels.com.ph",
+    "internet_access": "wlan",
+    "name": "GV Hotel",
+    "phone": "+63 32 495 4388",
+    "tourism": "hotel",
+    "website": "https://www.gvhotels.com.ph/"
+  }
+},
+{
+  "type": "way",
+  "id": 1378835318,
+  "center": {
+    "lat": 10.3121813,
+    "lon": 123.9510333
+  },
+  "nodes": [
+    12767881463,
+    12767881464,
+    12767881465,
+    12767881466,
+    12767881463
+  ],
+  "tags": {
+    "building": "yes",
+    "name": "Family Barkada's Travellers Inn",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 1378853682,
+  "center": {
+    "lat": 10.3119035,
+    "lon": 123.9519684
+  },
+  "nodes": [
+    12768091249,
+    12768091250,
+    12768091251,
+    12768091252,
+    12768091249
+  ],
+  "tags": {
+    "building": "yes",
+    "name": "You & Me Inn",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 1422237167,
+  "center": {
+    "lat": 10.2848444,
+    "lon": 123.9973832
+  },
+  "nodes": [
+    13070312897,
+    13070312896,
+    13070312895,
+    13070312894,
+    13070312893,
+    13070312892,
+    13070312897
+  ],
+  "tags": {
+    "addr:housename": "EGI Cebu Resort & Hotel",
+    "building": "hotel",
+    "name": "City by the Sea Hotel",
+    "opening_hours": "24/7",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 1422392748,
+  "center": {
+    "lat": 10.2986448,
+    "lon": 124.0155495
+  },
+  "nodes": [
+    13071748832,
+    13071748829,
+    13071748830,
+    13071748831,
+    13071748832
+  ],
+  "tags": {
+    "addr:postcode": "6015",
+    "bar": "yes",
+    "email": "info@thereef.ph",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name": "The Reef Island Resort",
+    "phone": "+63324660000",
+    "resort": "resort",
+    "tourism": "hotel",
+    "website": "https://thereef.ph/"
+  }
+},
+{
+  "type": "way",
+  "id": 1422416606,
+  "center": {
+    "lat": 10.3110534,
+    "lon": 124.0068483
+  },
+  "nodes": [
+    9882060117,
+    13071948367,
+    13071948366,
+    9882060117
+  ],
+  "tags": {
+    "addr:postcode": "6015",
+    "addr:street": "Manuel L. Quezon National Highway",
+    "internet_access": "wlan",
+    "name": "1521 Hotel",
+    "opening_hours": "24/7",
+    "previously": "n9882060117",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 1436320337,
+  "center": {
+    "lat": 10.2875735,
+    "lon": 124.0002554
+  },
+  "nodes": [
+    13201851974,
+    13201851972,
+    13201851971,
+    13201851970,
+    13201851969,
+    13201851968,
+    13201851973,
+    13201851967,
+    13201851966,
+    13201851965,
+    13201851964,
+    13201851963,
+    13201851962,
+    13201851961,
+    13201851960,
+    13201851959,
+    13201851975,
+    14098524943,
+    14098524944,
+    13201851958,
+    13201851957,
+    13201851956,
+    13201851974
+  ],
+  "tags": {
+    "building": "yes",
+    "name": "Bluewater Maribago Beach Resort",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 1503383980,
+  "center": {
+    "lat": 10.2990713,
+    "lon": 124.0157615
+  },
+  "nodes": [
+    13758890122,
+    13758890123,
+    13758890124,
+    13758890125,
+    13758890122
+  ],
+  "tags": {
+    "amenity": "restaurant",
+    "check_date": "2026-07-29",
+    "check_date:opening_hours": "2026-07-29",
+    "cuisine": "brunch;filipino;grill",
+    "name": "HALINA at The Grounds",
+    "opening_hours": "Mo-Th 11:00-21:00; Fr-Su 11:00-22:00",
+    "outdoor_seating": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1503386187,
+  "center": {
+    "lat": 10.2987682,
+    "lon": 124.0158106
+  },
+  "nodes": [
+    13758837788,
+    13758837789,
+    13758837790,
+    13758837791,
+    13758837788
+  ],
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "regional;indonesian;malaysian;indian;thai",
+    "name": "HWKR",
+    "opening_hours": "Fr-Su 06:30-11:00, 12:00-15:00, 17:00-22:00; Mo-Th 06:30-10:30, 17:00-21:00",
+    "phone": "+63324660000",
+    "website": "https://www.theabacagroup.com/concept/hwkr"
+  }
+},
+{
+  "type": "way",
+  "id": 1594173828,
+  "center": {
+    "lat": 10.3290231,
+    "lon": 124.0370772
+  },
+  "nodes": [
+    14488226452,
+    14488226453,
+    14488226454,
+    14488226455,
+    14488226452
+  ],
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "seafood",
+    "name": "Pink Floyd Restobar"
+  }
+}
+
+  ]
+}

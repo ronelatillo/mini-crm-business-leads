@@ -1,5 +1,5 @@
 [out:json][timeout:60];
-(area["name"="Cebu City"]["admin_level"="6"];	area["name"="Mandaue"]["admin_level"="6"];area["name"="Lapu-Lapu"];)->.searchArea;
+area["name"="Cebu City"]["admin_level"="6"]->.searchArea;
 (
   node["amenity"="restaurant"]["name"](area.searchArea);
   way["amenity"="restaurant"]["name"](area.searchArea);
