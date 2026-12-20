@@ -1,60 +1,79 @@
-
-import { useState, useEffect } from 'react';
+import { useState } from 'react';
 import './LeadPage.css';
 import LeadTable from '../../components/LeadTable/LeadTable.jsx';
-import LeadCardCounts from '../../components/LeadCardCounts/LeadCardCounts';
+import LeadCardCount from '../../components/LeadCardCounts/LeadCardCounts.jsx';
+import LeadDataDrawer from '../../components/LeadDataDrawer/LeadDataDrawer.jsx';
+import Footer from '../../components/Footer/Footer.jsx';
+import { useLeadDrawer, useLeadFilters, useLeads, useStatusCounts } from '../../hooks/useLeads.js';
+
+const initialQuery = {
+  page: 0,
+  size: 10,
+  search: '',
+  city: '',
+  category: '',
+};
 
 export default function LeadPage() {
-    const [leads, setLeads] = useState([]);
-    const [loading, setLoading] = useState(true);
-    const [error, setError] = useState(null);
+  const [query, setQuery] = useState(initialQuery);
 
-    useEffect(() => {
-        const fetchLeads = async () => {
-            setLoading(true);
-            setError(null);
-            try {
-                const response = await fetch('/api/leads');
-                if (!response.ok) {
-                    throw new Error('Failed to fetch leads');
-                }
-                const data = await response.json();
-                setLeads(data);
-            } catch (err) {
-                setError(err.message);
-            } finally {
-                setLoading(false);
-            }
-        };
+  const leads = useLeads(query, setQuery);
+  const { filters, error: filtersError } = useLeadFilters();
+  const counts = useStatusCounts();
+  const drawer = useLeadDrawer(() => {
+    leads.reload();
+    counts.reload();
+  });
 
-        fetchLeads();
-    }, []);
+  const error = leads.error || filtersError || counts.error;
 
-    return (
-        <div className="lead-page">
-            <header className="lead-page-header">
-                <div>
-                    <div className="lead-page-title-row">
-                        <h1 className="lead-page-title">Leads</h1>
-                        {!loading && !error && 
-                        <span className="lead-page-total">{leads.length} total</span>}
-                    </div>
-                    <p className="lead-page-subtitle">Manage your leads effectively</p>
-                </div>
-            </header>
-            
-            <section className="lead-page-contents">
-                {loading && <p className="lead-page-message">Loading...</p>}
-                {error && <p className="lead-page-message lead-page-error">Error: {error}</p>}
-                
-
-                {!loading && !error && (
-                    <>
-                        <LeadCardCounts leads={leads} />
-                        <LeadTable leads={leads} />
-                    </>
-                )}
-            </section>
+  return (
+    <div className="lead-page">
+      <header className="lead-page-header">
+        <div>
+          <div className="lead-page-title-row">
+            <h1 className="lead-page-title">Leads</h1>
+            {leads.pageData && (
+              <span className="lead-page-total">
+                {leads.pageData.totalElements.toLocaleString()} total
+              </span>
+            )}
+          </div>
+          <p className="lead-page-subtitle">Filter local hospitality leads and click any row to update contact info, notes, or status.</p>
         </div>
-    );
+      </header>
+
+      <section className="lead-page-contents">
+        {error && (
+          <p className="lead-page-message lead-page-error" role="alert">
+            Error: {error}
+          </p>
+        )}
+
+        <LeadCardCount StatusCount={counts.statusCount} />
+
+        <LeadTable
+          pageData={leads.pageData}
+          filters={filters}
+          query={query}
+          onQueryChange={setQuery}
+          loading={leads.loading}
+          onLeadSelect={drawer.open}
+        />
+
+        {drawer.isOpen && (
+          <LeadDataDrawer
+            lead={drawer.lead}
+            loading={drawer.loading}
+            saving={drawer.saving}
+            error={drawer.error}
+            onClose={drawer.close}
+            onSave={drawer.save}
+          />
+        )}
+      </section>
+      <hr className="custom-hr" />
+      <Footer />
+    </div>
+  );
 }

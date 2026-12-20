@@ -1,12 +1,10 @@
 import './LeadCardCounts.css';
 
-export default function LeadCardCounts({ leads = [] }) {
-    const total = leads.length;
+export default function LeadCardCounts({ StatusCount }) {
+    const total = StatusCount?.totalLead || 0;
 
     const countByStatus = (status) =>
-        leads.filter(
-        (lead) => String(lead.status ?? '').trim().toLowerCase() === status
-        ).length;
+        StatusCount?.[status] || 0;
 
     const getPercentage = (count) =>
         total === 0 ? 0 : Math.round((count / total) * 100);
@@ -21,17 +19,17 @@ export default function LeadCardCounts({ leads = [] }) {
         {
         key: 'new',
         label: 'New Leads',
-        count: countByStatus('new'),
+        count: countByStatus('newCount'),
         },
         {
         key: 'contacted',
         label: 'Contacted',
-        count: countByStatus('contacted'),
+        count: countByStatus('contactedCount'),
         },
         {
         key: 'interested',
         label: 'Interested',
-        count: countByStatus('interested'),
+        count: countByStatus('interestedCount'),
         },
     ];
 

@@ -2,16 +2,18 @@ package com.crm.backend.service;
 
 import com.crm.backend.dto.LeadFiltersResponseDTO;
 import com.crm.backend.dto.LeadResponseDTO;
+import com.crm.backend.dto.StatusCountResponseDTO;
 import com.crm.backend.dto.UpdateLeadRequestDTO;
 import com.crm.backend.model.Lead;
 import com.crm.backend.repository.LeadRepository;
 import jakarta.servlet.http.HttpServletResponse;
+import org.springframework.data.domain.Page;
+import org.springframework.data.domain.Pageable;
+import org.springframework.data.domain.PageRequest;
 import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Service;
 import org.springframework.web.server.ResponseStatusException;
 
-import java.io.IOException;
-import java.io.PrintWriter;
 import java.util.List;
 
 @Service
@@ -22,11 +24,10 @@ public class LeadService {
         this.leadRepository = leadRepository;
     }
 
-    public List<LeadResponseDTO> getFilteredLeads(String search, String city, String category){
-        return leadRepository.findFilteredLeads(search, city, category)
-                .stream()
-                .map(LeadResponseDTO::from)
-                .toList();
+    public Page<LeadResponseDTO> getLeadsPage(String search, String city, String category, int page, int size){
+        Pageable pageable = PageRequest.of(page,size);
+        return leadRepository.findFilteredLeads(search, city, category, pageable)
+                .map(LeadResponseDTO::from);
     }
 
     public LeadFiltersResponseDTO getFilteredByOptions(){
@@ -35,6 +36,7 @@ public class LeadService {
                 leadRepository.findDistinctCategory()
         );
     }
+
 
     public LeadResponseDTO getLeadById(Long id){
         Lead lead = leadRepository.findById(id)
@@ -51,7 +53,7 @@ public class LeadService {
         exist.setEmail(request.email());
         exist.setWebsite(request.website());
         exist.setPhone(request.phone());
-        exist.setCity(request.phone());
+        exist.setCity(request.city());
         exist.setAddress(request.address());
         exist.setStatus(request.status());
         exist.setNotes(request.notes());
@@ -59,12 +61,36 @@ public class LeadService {
         return LeadResponseDTO.from(leadRepository.save(exist));
     }
 
+    public StatusCountResponseDTO getStatusesCounts(){
+        List<LeadRepository.statusQuery> leadStatus = leadRepository.countLeadsByStatus();
+        long totalCount = 0;
+        long newCount = 0;
+        long contactedCount = 0;
+        long interestedCount = 0;
+
+        for(LeadRepository.statusQuery row : leadStatus){
+            long count = row.getCount();
+            totalCount += count;
+
+            if(row.getStatus() == null) continue;
+
+            switch(row.getStatus()){
+                case New -> newCount = count;
+                case Contacted -> contactedCount = count;
+                case Interested -> interestedCount = count;
+            }
+        }
+
+        return new StatusCountResponseDTO(totalCount, newCount, contactedCount, interestedCount);
+    }
+
 
     public String exportDataToCSV(String search, String city, String category){
-        List<LeadResponseDTO> response = getFilteredLeads(search,city,category);
-
+        List<LeadResponseDTO> response = leadRepository.findFilteredLeads(search, city, category, Pageable.unpaged())
+                .map(LeadResponseDTO::from)
+                .getContent();
         StringBuilder sb = new StringBuilder();
-        sb.append("name,category,city,address,sourceUrl,phone,email,website,status,notes");
+        sb.append("name,category,city,address,sourceUrl,phone,email,website,status,notes\n");
 
         for(LeadResponseDTO lead: response){
             String row = String.join(",",
@@ -86,6 +112,10 @@ public class LeadService {
 
     }
 
+
+
+
+
     private String csv(String input){
         if(input == null){
             return "";
@@ -96,5 +126,7 @@ public class LeadService {
         }
         return input;
     }
+
+
 
 }

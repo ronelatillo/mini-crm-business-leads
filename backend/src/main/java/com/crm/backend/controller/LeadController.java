@@ -2,11 +2,13 @@ package com.crm.backend.controller;
 
 import com.crm.backend.dto.LeadFiltersResponseDTO;
 import com.crm.backend.dto.LeadResponseDTO;
+import com.crm.backend.dto.StatusCountResponseDTO;
 import com.crm.backend.dto.UpdateLeadRequestDTO;
 import com.crm.backend.model.Lead;
 import com.crm.backend.repository.LeadRepository;
 import com.crm.backend.service.LeadService;
 import jakarta.servlet.http.HttpServletResponse;
+import org.springframework.data.domain.Page;
 import org.springframework.data.repository.query.Param;
 import org.springframework.http.HttpHeaders;
 import org.springframework.http.ResponseEntity;
@@ -39,18 +41,21 @@ public class LeadController {
 
         return ResponseEntity.ok()
                 .header(HttpHeaders.CONTENT_TYPE, "text/csv; charset=UTF-8")
-                .header(HttpHeaders.CONTENT_DISPOSITION, "attachment: filename=\"leads.csv\"")
+                .header(HttpHeaders.CONTENT_DISPOSITION, "attachment; filename=\"leads.csv\"")
                 .body(csv);
     }
 
 
     @GetMapping
-    public List<LeadResponseDTO> getLeads(
+    public Page<LeadResponseDTO> getLeadsPage(
             @RequestParam(required = false) String search,
             @RequestParam(required = false) String city,
-            @RequestParam(required = false) String category
+            @RequestParam(required = false) String category,
+            @RequestParam(defaultValue = "0") int page,
+            @RequestParam(defaultValue = "10") int size
+
     ){
-        return leadService.getFilteredLeads(search, city, category);
+        return leadService.getLeadsPage(search, city, category, page, size);
     }
 
     @GetMapping("/filters")
@@ -69,6 +74,11 @@ public class LeadController {
             @RequestBody UpdateLeadRequestDTO updateLeadRequestDTO
     ){
         return leadService.updateLead(id, updateLeadRequestDTO);
+    }
+
+    @GetMapping("/counts")
+    public StatusCountResponseDTO getCountOfEachStatuses(){
+        return leadService.getStatusesCounts();
     }
 
 }
