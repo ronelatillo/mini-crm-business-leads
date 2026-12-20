@@ -1,3 +1,8 @@
+// Run once per city. Change only the area line.
+// area["name"="Cebu City"]["admin_level"="6"]->.searchArea;
+// area["name"="Mandaue"]["admin_level"="6"]->.searchArea;
+// area["name"="Lapu-Lapu"]->.searchArea;
+
 [out:json][timeout:60];
 area["name"="Cebu City"]["admin_level"="6"]->.searchArea;
 (

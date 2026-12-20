@@ -1,6 +1,6 @@
 # Cube CRM: Mini CRM for Business Leads
 
-A small CRM for finding Philippine restaurants, cafés, and hotels and checking the source of each lead. It loads 1,351 leads in Cebu City, Mandaue, and Lapu-Lapu from OpenStreetMap into a searchable table. You can filter by city or category, open a lead, edit its details, and save a note or a status (New, Contacted, Interested). Edits are stored in a database and appear in the CSV export.
+A small CRM for finding Philippine restaurants, cafés, and hotels and checking the source of each lead. It loads 1,332 leads in Cebu City, Mandaue, and Lapu-Lapu from OpenStreetMap into a searchable table. You can filter by city or category, open a lead, edit its details, and save a note or a status (New, Contacted, Interested). Edits are stored in a database and appear in the CSV export.
 
 ## Tech stack
 
@@ -82,8 +82,8 @@ The **Source** column shows where each lead came from. In the drawer, **View on 
 - **Source:** OpenStreetMap, collected with the Overpass API.
 - **Query:** `collection/overpass_query.txt`. It selects named restaurants, cafés, and hotels inside one city area. It was run once each for Cebu City, Mandaue, and Lapu-Lapu, so each record can be assigned the city it was collected from.
 - **Raw results:** `collection/raw-cebucity.json`, `collection/raw-mandaue.json`, and `collection/raw-lapulapu.json`.
-- **Cleaning script:** `collection/clean_leads.js`. It maps categories, builds the address, normalizes city names, keeps the OpenStreetMap source URL, and drops duplicate listings of the same branch.
-- **Final dataset:** `collection/leads.csv`, with 1,351 leads (737 restaurants, 332 cafés, 282 hotels). The backend loads a copy from `backend/src/main/resources/leads.csv`.
+- **Cleaning script:** `collection/clean_leads.js`. It maps categories, builds the address, normalizes city names, keeps the OpenStreetMap source URL, and merges duplicate listings of the same branch.
+- **Final dataset:** `collection/leads.csv`, with 1,332 leads (732 restaurants, 329 cafés, 271 hotels). The backend loads a copy from `backend/src/main/resources/leads.csv`.
 
 ### Fields
 
@@ -98,7 +98,7 @@ If a place has no street address tags, the address column holds its coordinates 
 
 ### Uniqueness
 
-Listings with the same name and the same location (coordinates rounded to 4 decimals, about 11 m) count once. Branches at different locations stay as separate leads.
+Listings with the same name within 75 m count as one branch, and the record with more contact details is kept. Branches with the same name farther apart stay as separate leads.
 
 ### Regenerating the data
 

@@ -6,8 +6,8 @@ const SOURCES = [
   { file: 'raw-lapulapu.json', city: 'Lapu-Lapu City' },
 ];
 
-const seen = new Set();
-const rows = [];
+const NEAR_METERS = 75;
+const kept = [];
 
 const escapeCsv = (val) => {
   if (!val) return '';
@@ -15,14 +15,47 @@ const escapeCsv = (val) => {
   return /[",\n]/.test(str) ? `"${str}"` : str;
 };
 
-// Normalise the many spellings found in OSM tags.
 function normalizeCity(raw, fallback) {
-  const value = (raw || '').trim().toLowerCase().replace(/[^a-z]/g, '');
+  const value = (raw || '')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .trim()
+    .toLowerCase()
+    .replace(/[^a-z]/g, '');
+
   if (!value) return fallback;
-  if (value === 'cebu' || value === 'cebucity') return 'Cebu City';
+  if (value === 'cebu' || value === 'cebucity' || value === 'baniladcebucity') return 'Cebu City';
   if (value === 'mandaue' || value === 'mandauecity') return 'Mandaue City';
-  if (value === 'lapulapu' || value === 'lapulapucity') return 'Lapu-Lapu City';
-  return raw.trim();
+  if (value === 'lapulapu' || value === 'lapulapucity' || value === 'lapulapucebu') return 'Lapu-Lapu City';
+  if (value === 'pardo' || value === 'sannicolascentral') return 'Cebu City';
+  return fallback;
+}
+
+function distanceMeters(a, b) {
+  const R = 6371000;
+  const rad = (d) => (d * Math.PI) / 180;
+  const dLat = rad(b.lat - a.lat);
+  const dLon = rad(b.lon - a.lon);
+  const h =
+    Math.sin(dLat / 2) ** 2 +
+    Math.cos(rad(a.lat)) * Math.cos(rad(b.lat)) * Math.sin(dLon / 2) ** 2;
+  return 2 * R * Math.asin(Math.sqrt(h));
+}
+
+function addRecord(record) {
+  const duplicate = kept.find(
+    (item) => item.key === record.key && distanceMeters(item, record) < NEAR_METERS,
+  );
+
+  if (!duplicate) {
+    kept.push(record);
+    return;
+  }
+
+  console.log(`Merged duplicate: ${record.name} (${record.sourceUrl} ~ ${duplicate.sourceUrl})`);
+  if (record.score > duplicate.score) {
+    Object.assign(duplicate, record);
+  }
 }
 
 for (const source of SOURCES) {
@@ -43,17 +76,13 @@ for (const source of SOURCES) {
     const lon = el.lon ?? el.center?.lon;
     if (!lat || !lon) continue;
 
-    // Same branch listed twice (e.g. once as a node and once as a way)
-    const dedupKey = `${name.toLowerCase()}|${lat.toFixed(4)}|${lon.toFixed(4)}`;
-    if (seen.has(dedupKey)) continue;
-    seen.add(dedupKey);
-
     const addrParts = [
       tags['addr:housenumber'],
       tags['addr:street'],
       tags['addr:barangay'] || tags['addr:district'],
     ].filter(Boolean);
-    const address = addrParts.length > 0
+    const hasStreetAddress = addrParts.length > 0;
+    const address = hasStreetAddress
       ? addrParts.join(', ')
       : `${lat.toFixed(5)}, ${lon.toFixed(5)}`;
 
@@ -63,13 +92,26 @@ for (const source of SOURCES) {
     const email = tags.email || tags['contact:email'] || '';
     const website = tags.website || tags['contact:website'] || '';
 
-    rows.push([
-      name, category, city, address, sourceUrl,
-      phone, email, website, 'New', '',
-    ].map(escapeCsv).join(','));
+    const score =
+      (phone ? 1 : 0) +
+      (email ? 1 : 0) +
+      (website ? 1 : 0) +
+      (hasStreetAddress ? 1 : 0);
+
+    addRecord({
+      key: name.toLowerCase().replace(/[^a-z0-9]/g, ''),
+      name,
+      lat,
+      lon,
+      sourceUrl,
+      score,
+      row: [name, category, city, address, sourceUrl, phone, email, website, 'New', '']
+        .map(escapeCsv)
+        .join(','),
+    });
   }
 }
 
 const header = 'name,category,city,address,sourceUrl,phone,email,website,status,notes';
-fs.writeFileSync('leads.csv', [header, ...rows].join('\n'), 'utf8');
-console.log(`Saved ${rows.length} unique leads to leads.csv`);
+fs.writeFileSync('leads.csv', [header, ...kept.map((item) => item.row)].join('\n'), 'utf8');
+console.log(`Saved ${kept.length} unique leads to leads.csv`);
