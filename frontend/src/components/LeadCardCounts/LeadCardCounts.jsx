@@ -14,7 +14,7 @@ export default function LeadCardCounts({ StatusCount }) {
         key: 'total',
         label: 'Total Leads',
         count: total,
-        note: 'All leads in your CRM',
+        note: 'All leads in the CRM',
         },
         {
         key: 'new',

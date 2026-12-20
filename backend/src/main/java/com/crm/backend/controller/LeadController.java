@@ -7,7 +7,6 @@ import com.crm.backend.dto.UpdateLeadRequestDTO;
 import com.crm.backend.model.Lead;
 import com.crm.backend.repository.LeadRepository;
 import com.crm.backend.service.LeadService;
-import jakarta.servlet.http.HttpServletResponse;
 import org.springframework.data.domain.Page;
 import org.springframework.data.repository.query.Param;
 import org.springframework.http.HttpHeaders;

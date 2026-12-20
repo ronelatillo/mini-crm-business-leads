@@ -1,0 +1,2481 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-20T17:35:20Z",
+    "timestamp_areas_base": "2026-12-20T13:04:20Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 413986543,
+  "lat": 10.3259180,
+  "lon": 123.9225788,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Jo's Chicken Inasal",
+    "ph:contributor": "cfbate"
+  }
+},
+{
+  "type": "node",
+  "id": 490429597,
+  "lat": 10.3245965,
+  "lon": 123.9347770,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Joven Restaurant & Manila FoodShop"
+  }
+},
+{
+  "type": "node",
+  "id": 1933286929,
+  "lat": 10.3310372,
+  "lon": 123.9438776,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "Tapsilogan",
+    "name": "Mahlzeit MealTime!"
+  }
+},
+{
+  "type": "node",
+  "id": 2134836863,
+  "lat": 10.3356067,
+  "lon": 123.9338755,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Mang Inasal"
+  }
+},
+{
+  "type": "node",
+  "id": 2141052246,
+  "lat": 10.3381113,
+  "lon": 123.9427006,
+  "tags": {
+    "amenity": "cafe",
+    "cuisine": "sandwich",
+    "name": "Korner Kafe"
+  }
+},
+{
+  "type": "node",
+  "id": 2257831522,
+  "lat": 10.3354282,
+  "lon": 123.9340019,
+  "tags": {
+    "amenity": "cafe",
+    "cuisine": "coffee_shop",
+    "name": "Bo's Coffee"
+  }
+},
+{
+  "type": "node",
+  "id": 2257857285,
+  "lat": 10.3360720,
+  "lon": 123.9346697,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Dong Juan"
+  }
+},
+{
+  "type": "node",
+  "id": 2257857297,
+  "lat": 10.3358425,
+  "lon": 123.9348870,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Tsiboom"
+  }
+},
+{
+  "type": "node",
+  "id": 2257948977,
+  "lat": 10.3258259,
+  "lon": 123.9340984,
+  "tags": {
+    "addr:building": "Building 3",
+    "addr:housename": "Parkmall",
+    "amenity": "restaurant",
+    "name": "Chika-an"
+  }
+},
+{
+  "type": "node",
+  "id": 2257948982,
+  "lat": 10.3246411,
+  "lon": 123.9346939,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Coffee Dream"
+  }
+},
+{
+  "type": "node",
+  "id": 2257948989,
+  "lat": 10.3247651,
+  "lon": 123.9346805,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Dong Juan"
+  }
+},
+{
+  "type": "node",
+  "id": 2257948996,
+  "lat": 10.3252189,
+  "lon": 123.9339965,
+  "tags": {
+    "addr:housename": "Parkmall",
+    "amenity": "cafe",
+    "cuisine": "coffee_shop",
+    "name": "Bo's Coffee"
+  }
+},
+{
+  "type": "node",
+  "id": 2257949001,
+  "lat": 10.3244036,
+  "lon": 123.9345222,
+  "tags": {
+    "addr:housename": "Parkmall",
+    "amenity": "restaurant",
+    "name": "Joven's Grill"
+  }
+},
+{
+  "type": "node",
+  "id": 2257949006,
+  "lat": 10.3258100,
+  "lon": 123.9346322,
+  "tags": {
+    "addr:building": "Building 3",
+    "addr:housename": "Parkmall",
+    "amenity": "restaurant",
+    "name": "Moon Cafe"
+  }
+},
+{
+  "type": "node",
+  "id": 2257964610,
+  "lat": 10.3252928,
+  "lon": 123.9338651,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Tandoori"
+  }
+},
+{
+  "type": "node",
+  "id": 2760376392,
+  "lat": 10.3399103,
+  "lon": 123.9230886,
+  "tags": {
+    "addr:street": "A. S. Fortuna Street",
+    "name": "Ichiriki Chaya",
+    "name:ja": "一力茶屋",
+    "phone": "+63 32 345 1300",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 2760379154,
+  "lat": 10.3398955,
+  "lon": 123.9231262,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "japanese",
+    "name": "Ichiriki Chaya",
+    "name:ja": "一力茶屋",
+    "phone": "+63 32 345 1300"
+  }
+},
+{
+  "type": "node",
+  "id": 2772298659,
+  "lat": 10.3435343,
+  "lon": 123.9147782,
+  "tags": {
+    "addr:street": "A. S. Fortuna Street",
+    "amenity": "restaurant",
+    "contact:phone": "+639567120113;+639273496252;+63324627218",
+    "cuisine": "korean",
+    "name": "Chosun Galbi",
+    "name:kr": "조선갈빗집"
+  }
+},
+{
+  "type": "node",
+  "id": 2774898376,
+  "lat": 10.3396874,
+  "lon": 123.9252246,
+  "tags": {
+    "addr:street": "A. S. Fortuna Street",
+    "amenity": "restaurant",
+    "cuisine": "korean",
+    "name": "Seohae",
+    "name:ko": "서해횟집"
+  }
+},
+{
+  "type": "node",
+  "id": 3605035957,
+  "lat": 10.3383835,
+  "lon": 123.9288057,
+  "tags": {
+    "addr:street": "A. S. Fortuna Street",
+    "amenity": "restaurant",
+    "cuisine": "international",
+    "description": "Creative Filipino And Western Cuisine",
+    "name": "La'mas"
+  }
+},
+{
+  "type": "node",
+  "id": 3725590264,
+  "lat": 10.3399528,
+  "lon": 123.9240712,
+  "tags": {
+    "addr:city": "Mandaue City",
+    "addr:postcode": "6014",
+    "addr:street": "A. S. Fortuna Street",
+    "amenity": "restaurant",
+    "cuisine": "philippine",
+    "name": "Trillis",
+    "smoking": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 3812245414,
+  "lat": 10.3351627,
+  "lon": 123.9346057,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "german",
+    "name": "Das Bierfass Cebu",
+    "name:en": "The Beer Barrel Cebu"
+  }
+},
+{
+  "type": "node",
+  "id": 4113477389,
+  "lat": 10.3344653,
+  "lon": 123.9405084,
+  "tags": {
+    "name": "Hidden Lodge",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4128581613,
+  "lat": 10.3209154,
+  "lon": 123.9288332,
+  "tags": {
+    "name": "Cebu Westown Lagoon",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4242358708,
+  "lat": 10.3253662,
+  "lon": 123.9337643,
+  "tags": {
+    "addr:housename": "Parkmall",
+    "amenity": "restaurant",
+    "name": "Fruitpops"
+  }
+},
+{
+  "type": "node",
+  "id": 4242363392,
+  "lat": 10.3253367,
+  "lon": 123.9338100,
+  "tags": {
+    "addr:housename": "Parkmall",
+    "amenity": "restaurant",
+    "cuisine": "japanese",
+    "name": "Sachi Authentic Japanese"
+  }
+},
+{
+  "type": "node",
+  "id": 4301766439,
+  "lat": 10.3502499,
+  "lon": 123.9486305,
+  "tags": {
+    "addr:housename": "Insular Square Mall",
+    "amenity": "cafe",
+    "brand": "Bo's Coffee",
+    "brand:wikidata": "Q30591352",
+    "cuisine": "coffee_shop",
+    "name": "Bo's Coffee",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4447093991,
+  "lat": 10.3263580,
+  "lon": 123.9336083,
+  "tags": {
+    "addr:housename": "Time Square 2",
+    "addr:street": "F.F. Cruz Avenue",
+    "amenity": "restaurant",
+    "description": "The Original Native Kitchen",
+    "name": "Conching"
+  }
+},
+{
+  "type": "node",
+  "id": 4464570204,
+  "lat": 10.3424442,
+  "lon": 123.9166049,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "AA BBQ"
+  }
+},
+{
+  "type": "node",
+  "id": 4611247289,
+  "lat": 10.3393555,
+  "lon": 123.9264775,
+  "tags": {
+    "addr:postcode": "6000",
+    "addr:street": "A. S. Fortuna Street",
+    "amenity": "restaurant",
+    "name": "Shan Dong"
+  }
+},
+{
+  "type": "node",
+  "id": 4620022589,
+  "lat": 10.3352667,
+  "lon": 123.9343790,
+  "tags": {
+    "addr:street": "A.S. Fortuna Avenue",
+    "amenity": "restaurant",
+    "cuisine": "japanese",
+    "internet_access": "wlan",
+    "name": "Nonki Teppan Yaki",
+    "name:en": "Nonki Teppan Yaki"
+  }
+},
+{
+  "type": "node",
+  "id": 4638764497,
+  "lat": 10.3252559,
+  "lon": 123.9339366,
+  "tags": {
+    "addr:housename": "Parkmall",
+    "amenity": "restaurant",
+    "name": "Da Vinci's"
+  }
+},
+{
+  "type": "node",
+  "id": 4650604225,
+  "lat": 10.3253181,
+  "lon": 123.9476159,
+  "tags": {
+    "addr:city": "Mandaue City",
+    "addr:street": "C.Ouano, Looc",
+    "amenity": "restaurant",
+    "cuisine": "chicken",
+    "name": "Tri Sister's"
+  }
+},
+{
+  "type": "node",
+  "id": 4664697792,
+  "lat": 10.3143868,
+  "lon": 123.9261996,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Peri-Peri Charcoal Chicken and Sauce Bar",
+    "name:en": "Peri-Peri Charcoal Chicken and Sauce Bar"
+  }
+},
+{
+  "type": "node",
+  "id": 4674830594,
+  "lat": 10.3387234,
+  "lon": 123.9326370,
+  "tags": {
+    "name": "Amax Inn Cebu",
+    "name:en": "Amax Inn Cebu",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4741659048,
+  "lat": 10.3347480,
+  "lon": 123.9411889,
+  "tags": {
+    "name": "Dohera hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4773883022,
+  "lat": 10.3252476,
+  "lon": 123.9350937,
+  "tags": {
+    "addr:housename": "Parkmall",
+    "amenity": "restaurant",
+    "name": "Kogi Q",
+    "name:en": "Kogi Q"
+  }
+},
+{
+  "type": "node",
+  "id": 4789353387,
+  "lat": 10.3389359,
+  "lon": 123.9276626,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "A&A eatery"
+  }
+},
+{
+  "type": "node",
+  "id": 4789353396,
+  "lat": 10.3389606,
+  "lon": 123.9275790,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Pearl Honam Meatshop and Restaurant"
+  }
+},
+{
+  "type": "node",
+  "id": 4875460894,
+  "lat": 10.3148586,
+  "lon": 123.9278761,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "SushiBoy"
+  }
+},
+{
+  "type": "node",
+  "id": 4887566821,
+  "lat": 10.3268113,
+  "lon": 123.9325608,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Red House Shabu Shabu",
+    "name:en": "Red House Shabu Shabu"
+  }
+},
+{
+  "type": "node",
+  "id": 5153120223,
+  "lat": 10.3398090,
+  "lon": 123.9364151,
+  "tags": {
+    "addr:postcode": "6014",
+    "addr:street": "V. Albaño Street",
+    "internet_access": "wlan",
+    "name": "La Maria",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 5158207322,
+  "lat": 10.3290850,
+  "lon": 123.9523019,
+  "tags": {
+    "name": "Copenhagen East",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 5274423409,
+  "lat": 10.3412694,
+  "lon": 123.9200968,
+  "tags": {
+    "addr:street": "A. S. Fortuna Street",
+    "amenity": "cafe",
+    "brand:wikidata": "Q30591352",
+    "cuisine": "coffee_shop",
+    "internet_access": "wlan",
+    "name": "Cafe Elim",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5295818126,
+  "lat": 10.3415217,
+  "lon": 123.9195297,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Tavolata",
+    "name:ja": "タボラタ"
+  }
+},
+{
+  "type": "node",
+  "id": 5446795522,
+  "lat": 10.3270266,
+  "lon": 123.9325299,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "buffet",
+    "name": "Buffet 101"
+  }
+},
+{
+  "type": "node",
+  "id": 5479218705,
+  "lat": 10.3361998,
+  "lon": 123.9324758,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Ocean Garden"
+  }
+},
+{
+  "type": "node",
+  "id": 6174648789,
+  "lat": 10.3266949,
+  "lon": 123.9328471,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Tokyo Table"
+  }
+},
+{
+  "type": "node",
+  "id": 6174649504,
+  "lat": 10.3218495,
+  "lon": 123.9332677,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Harbor City"
+  }
+},
+{
+  "type": "node",
+  "id": 6209410486,
+  "lat": 10.3351428,
+  "lon": 123.9500280,
+  "tags": {
+    "amenity": "restaurant",
+    "capacity": "50",
+    "cuisine": "regional;filipino_food",
+    "name": "Oyster Bay Restaurant"
+  }
+},
+{
+  "type": "node",
+  "id": 6361726485,
+  "lat": 10.3353525,
+  "lon": 123.9501966,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Oyster Bay"
+  }
+},
+{
+  "type": "node",
+  "id": 6402072687,
+  "lat": 10.3424702,
+  "lon": 123.9174779,
+  "tags": {
+    "addr:postcode": "6000",
+    "addr:street": "A. S. Fortuna Street",
+    "alt_name": "Oh Yuge",
+    "amenity": "restaurant",
+    "cuisine": "korean",
+    "name": "Fat Dois",
+    "opening_hours": "Sa-Th 17:30-22:00",
+    "phone": "+63 917 833 2999"
+  }
+},
+{
+  "type": "node",
+  "id": 6430067818,
+  "lat": 10.3417522,
+  "lon": 123.9196421,
+  "tags": {
+    "amenity": "cafe",
+    "cuisine": "coffee_shop",
+    "level": "0",
+    "name": "Cafe Berry",
+    "outdoor_seating": "yes",
+    "wifi": "customers"
+  }
+},
+{
+  "type": "node",
+  "id": 6435119285,
+  "lat": 10.3256551,
+  "lon": 123.9347505,
+  "tags": {
+    "addr:building": "Building 3",
+    "addr:housename": "Parkmall",
+    "amenity": "cafe",
+    "name": "Coffee Dream"
+  }
+},
+{
+  "type": "node",
+  "id": 6435119585,
+  "lat": 10.3257020,
+  "lon": 123.9347064,
+  "tags": {
+    "addr:building": "Building 3",
+    "addr:city": "Mandaue City",
+    "addr:housename": "Parkmall",
+    "addr:street": "C. D. Seno Street",
+    "amenity": "restaurant",
+    "cuisine": "bubble_tea;milktea",
+    "name": "Dakasi",
+    "opening_hours": "Mo-Su 11:00-20:00",
+    "phone": "2522997"
+  }
+},
+{
+  "type": "node",
+  "id": 6435119785,
+  "lat": 10.3257535,
+  "lon": 123.9346749,
+  "tags": {
+    "addr:building": "Building 3",
+    "addr:housename": "Parkmall",
+    "amenity": "restaurant",
+    "name": "Siknoy"
+  }
+},
+{
+  "type": "node",
+  "id": 6435119885,
+  "lat": 10.3259514,
+  "lon": 123.9345144,
+  "tags": {
+    "addr:building": "Building 3",
+    "addr:housename": "Parkmall",
+    "amenity": "restaurant",
+    "name": "Veranda"
+  }
+},
+{
+  "type": "node",
+  "id": 6463398688,
+  "lat": 10.3425373,
+  "lon": 123.9180546,
+  "tags": {
+    "addr:barangay": "Banilad",
+    "addr:city": "Mandaue",
+    "addr:province": "CEB",
+    "addr:street": "A. S. Fortuna Street",
+    "alt_name:ja-Latn": "Rāmen Yūshōken",
+    "amenity": "restaurant",
+    "cuisine": "ramen;japanese",
+    "name": "Yūshōken",
+    "name:en": "Ramen Yushoken",
+    "name:ja": "拉麺優勝軒",
+    "name:ja-Hira": "らあめん ゆうしょうけん",
+    "name:ja-Latn": "Râmen Yûsyôken",
+    "phone": "+63 (917) 802-8425;+63 (32) 367-7017",
+    "short_name:en": "Yushoken",
+    "short_name:ja": "優勝軒",
+    "website": "https://www.nipponhasha.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 6630643385,
+  "lat": 10.3473543,
+  "lon": 123.9292508,
+  "tags": {
+    "addr:street": "Greenhills Road",
+    "amenity": "restaurant",
+    "cuisine": "japanese",
+    "name": "Soba Kamakura",
+    "opening_hours": "Tu-Su 11:30-13:00, 16:30-20:30; Mo off || \"Reservations only. Call to confirm. \"",
+    "phone": "+63 906 719 2512",
+    "website": "https://soba-kamakura.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 6745447785,
+  "lat": 10.3265324,
+  "lon": 123.9329033,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "korean",
+    "internet_access": "wlan",
+    "name": "Dae Ga",
+    "opening_hours": "Mo-Su 11:00-00:00",
+    "phone": "+63 32 383 9929"
+  }
+},
+{
+  "type": "node",
+  "id": 7118139425,
+  "lat": 10.3470185,
+  "lon": 123.9270314,
+  "tags": {
+    "addr:city": "Mandaue City",
+    "addr:postcode": "6014",
+    "addr:street": "Hernan Cortes Street",
+    "air_conditioning": "yes",
+    "amenity": "cafe",
+    "cuisine": "milk_tea;coffee_shop",
+    "internet_access": "no",
+    "name": "Tea Tah Pastries and Drinks",
+    "outdoor_seating": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7260034934,
+  "lat": 10.3398523,
+  "lon": 123.9252553,
+  "tags": {
+    "amenity": "cafe",
+    "cuisine": "coffee_shop",
+    "internet_access": "wlan",
+    "name": "2any1 Cafe"
+  }
+},
+{
+  "type": "node",
+  "id": 7260317870,
+  "lat": 10.3388879,
+  "lon": 123.9281139,
+  "tags": {
+    "addr:street": "A. S. Fortuna Street",
+    "name": "Moriyama Hotel",
+    "operator": "RedDoorz",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 8558700920,
+  "lat": 10.3252024,
+  "lon": 123.9351277,
+  "tags": {
+    "addr:housename": "Parkmall",
+    "amenity": "restaurant",
+    "branch": "Parkmall",
+    "name": "Choobi Choobi",
+    "name:en": "Choobi-Choobi Parkmall"
+  }
+},
+{
+  "type": "node",
+  "id": 8559186512,
+  "lat": 10.3328030,
+  "lon": 123.9443415,
+  "tags": {
+    "addr:street": "A.C. Cortes Avenue",
+    "amenity": "cafe",
+    "mapillary": "904721090088580",
+    "name": "Crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 8728752689,
+  "lat": 10.3680338,
+  "lon": 123.9402969,
+  "tags": {
+    "addr:city": "Mandaue",
+    "addr:postcode": "6014",
+    "addr:street": "Aurelio V. Alivio, Sr. Street",
+    "amenity": "restaurant",
+    "contact:facebook": "@OfficialOtakuYaki",
+    "cuisine": "takoyaki",
+    "email": "otakuyakiresto@gmail.com",
+    "name": "Otaku-Yaki Restaurant",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "phone": "09291875027",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9977182417,
+  "lat": 10.3287105,
+  "lon": 123.9207210,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "LOT 23 FOOD PARK"
+  }
+},
+{
+  "type": "node",
+  "id": 10680863305,
+  "lat": 10.3250158,
+  "lon": 123.9320770,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "regional",
+    "food:lechon": "yes",
+    "name": "Rico's Lechon"
+  }
+},
+{
+  "type": "node",
+  "id": 10731901005,
+  "lat": 10.3552923,
+  "lon": 123.9510792,
+  "tags": {
+    "internet_access": "wlan",
+    "name": "Verovino Suites",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 10835326615,
+  "lat": 10.3400072,
+  "lon": 123.9466192,
+  "tags": {
+    "addr:city": "Mandaue City",
+    "amenity": "restaurant",
+    "cuisine": "barbecue",
+    "facebook": "https://www.facebook.com/tesslechon/",
+    "name": "Tess Lechon Cebu",
+    "phone": "+63 32 238 1508"
+  }
+},
+{
+  "type": "node",
+  "id": 10911132560,
+  "lat": 10.3385153,
+  "lon": 123.9297271,
+  "tags": {
+    "addr:housenumber": "283",
+    "addr:street": "A. S. Fortuna Street",
+    "air_conditioning": "yes",
+    "amenity": "restaurant",
+    "bar": "yes",
+    "branch": "Izakaya Branch",
+    "check_date": "2025-10-05",
+    "cuisine": "japanese",
+    "diet:vegetarian": "yes",
+    "internet_access": "yes",
+    "internet_access:fee": "yes",
+    "internet_access:ssid": "www.nonki.ph",
+    "name": "Nonki",
+    "opening_hours": "Mo-Su 11:00-14:00, 16:30-21:00",
+    "outdoor_seating": "yes",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "takeaway": "yes",
+    "toilets": "yes",
+    "website": "https://www.nonki.ph",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10957095538,
+  "lat": 10.3464599,
+  "lon": 123.9508756,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Manabox",
+    "phone": "+639266264736",
+    "website": "https://www.foodpanda.ph/restaurant/f6e9/manabox-mandaue"
+  }
+},
+{
+  "type": "node",
+  "id": 10975447612,
+  "lat": 10.3431199,
+  "lon": 123.9290860,
+  "tags": {
+    "amenity": "cafe",
+    "cuisine": "coffee_shop",
+    "email": "info@stoplightcafe.com",
+    "facebook": "https://www.facebook.com/stoplightcafe",
+    "internet_access": "yes",
+    "internet_access:fee": "no",
+    "name": "Stoplight Cafe",
+    "opening_hours": "Tu-Su 09:00-20:00",
+    "outdoor_seating": "yes",
+    "phone": "+63 995 670 6129",
+    "website": "https://stoplightcafe.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 11201325563,
+  "lat": 10.3685439,
+  "lon": 123.9318308,
+  "tags": {
+    "addr:city": "Mandaue",
+    "addr:district": "Canduman",
+    "addr:postcode": "6014",
+    "addr:province": "Cebu",
+    "addr:street": "H. Abellana Street",
+    "amenity": "cafe",
+    "name": "Don Macchiatos"
+  }
+},
+{
+  "type": "node",
+  "id": 11201330799,
+  "lat": 10.3685229,
+  "lon": 123.9318887,
+  "tags": {
+    "addr:city": "Mandaue",
+    "addr:district": "Canduman",
+    "addr:housenumber": "878",
+    "addr:postcode": "6014",
+    "addr:province": "Cebu",
+    "addr:street": "H. Abellana Street",
+    "amenity": "restaurant",
+    "cuisine": "burger;silog",
+    "diet:meat": "yes",
+    "name": "Don Silogan"
+  }
+},
+{
+  "type": "node",
+  "id": 11468737370,
+  "lat": 10.3263719,
+  "lon": 123.9336384,
+  "tags": {
+    "addr:housename": "Time Square 2",
+    "name": "Kojo hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 11502794705,
+  "lat": 10.3685610,
+  "lon": 123.9317580,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "JJC Party Trays and Food Packages"
+  }
+},
+{
+  "type": "node",
+  "id": 11617033539,
+  "lat": 10.3220859,
+  "lon": 123.9334896,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "Bo's Coffee",
+    "brand:wikidata": "Q30591352",
+    "cuisine": "coffee_shop",
+    "name": "Bo's Coffee",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11617052173,
+  "lat": 10.3218891,
+  "lon": 123.9340362,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Pala Pala"
+  }
+},
+{
+  "type": "node",
+  "id": 11640498097,
+  "lat": 10.3467060,
+  "lon": 123.9479481,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "filipino",
+    "name": "Welvic"
+  }
+},
+{
+  "type": "node",
+  "id": 11901491384,
+  "lat": 10.3504302,
+  "lon": 123.9489193,
+  "tags": {
+    "amenity": "cafe",
+    "contact:email": "doppiocoffee2016@gmail.com",
+    "contact:facebook": "https://www.facebook.com/doppiocoffeeph",
+    "cuisine": "coffee_shop",
+    "name": "Doppio Coffee",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "outdoor_seating": "no",
+    "phone": "+639183687900"
+  }
+},
+{
+  "type": "node",
+  "id": 12303127283,
+  "lat": 10.3299265,
+  "lon": 123.9476854,
+  "tags": {
+    "addr:city": "Mandaue",
+    "addr:postcode": "6014",
+    "addr:street": "D.M. Cortes Avenue",
+    "amenity": "cafe",
+    "branch": "Mandaue",
+    "contact:facebook": "@TDGcebu",
+    "cuisine": "coffee_shop",
+    "name": "TDG",
+    "official_name": "The Daily Grind"
+  }
+},
+{
+  "type": "node",
+  "id": 12303136151,
+  "lat": 10.3293169,
+  "lon": 123.9482298,
+  "tags": {
+    "addr:city": "Mandaue",
+    "addr:postcode": "6014",
+    "addr:province": "Cebu",
+    "addr:street": "D.M. Cortes Avenue",
+    "amenity": "restaurant",
+    "contact:facebook": "https://www.facebook.com/p/Nanhai-Seafood-Restaurant-61553995807467/",
+    "cuisine": "seafood",
+    "email": "Nanhaiseafoodresto@gmail.com",
+    "name": "Nanhai Seafood Restaurant",
+    "phone": "+63 995 883 0781"
+  }
+},
+{
+  "type": "node",
+  "id": 12303142197,
+  "lat": 10.3294079,
+  "lon": 123.9481135,
+  "tags": {
+    "addr:city": "Mandaue",
+    "addr:postcode": "6014",
+    "addr:province": "Cebu",
+    "addr:street": "D.M. Cortes Avenue",
+    "amenity": "restaurant",
+    "contact:facebook": "https://www.facebook.com/people/Deelax-Restobar/61561965207727/",
+    "name": "Deelax RestoBar",
+    "phone": "+63 966 335 5659"
+  }
+},
+{
+  "type": "node",
+  "id": 12303882401,
+  "lat": 10.3337162,
+  "lon": 123.9429418,
+  "tags": {
+    "addr:housenumber": "6014",
+    "addr:street": "A.C. Cortes Avenue",
+    "name": "Fairfield by Marriott, Mandaue City",
+    "phone": "(032)355 8860",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 12303910401,
+  "lat": 10.3340037,
+  "lon": 123.9465457,
+  "tags": {
+    "addr:street": "M. Quizon Street",
+    "amenity": "restaurant",
+    "name": "Black Smokehaus"
+  }
+},
+{
+  "type": "node",
+  "id": 12393350800,
+  "lat": 10.3263682,
+  "lon": 123.9335236,
+  "tags": {
+    "addr:housename": "Time Square 2",
+    "name": "Kojo Hotels",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 12517713251,
+  "lat": 10.3446776,
+  "lon": 123.9310813,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "chicken",
+    "name": "Pastelan Chickenpater"
+  }
+},
+{
+  "type": "node",
+  "id": 12517713254,
+  "lat": 10.3447825,
+  "lon": 123.9309747,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Tealee Eatery"
+  }
+},
+{
+  "type": "node",
+  "id": 12522204006,
+  "lat": 10.3550881,
+  "lon": 123.9207615,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Zachayur Eatery"
+  }
+},
+{
+  "type": "node",
+  "id": 12522256750,
+  "lat": 10.3537979,
+  "lon": 123.9219551,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Eatery"
+  }
+},
+{
+  "type": "node",
+  "id": 12525724730,
+  "lat": 10.3485108,
+  "lon": 123.9264116,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Virgie Eatery"
+  }
+},
+{
+  "type": "node",
+  "id": 12525724747,
+  "lat": 10.3485867,
+  "lon": 123.9263331,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Noy Georges Laragnan"
+  }
+},
+{
+  "type": "node",
+  "id": 12525724944,
+  "lat": 10.3508414,
+  "lon": 123.9245635,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Noy Georges Laragnan"
+  }
+},
+{
+  "type": "node",
+  "id": 12525725042,
+  "lat": 10.3529285,
+  "lon": 123.9228550,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "japanese; ramen",
+    "name": "Sachi"
+  }
+},
+{
+  "type": "node",
+  "id": 12525725060,
+  "lat": 10.3531191,
+  "lon": 123.9226209,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Arche Food Hauz and Lechon"
+  }
+},
+{
+  "type": "node",
+  "id": 12525725081,
+  "lat": 10.3536778,
+  "lon": 123.9221120,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Mankens Carenderia"
+  }
+},
+{
+  "type": "node",
+  "id": 12528699755,
+  "lat": 10.3474617,
+  "lon": 123.9279354,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Edgies Ngo Hiong Food House"
+  }
+},
+{
+  "type": "node",
+  "id": 12528699806,
+  "lat": 10.3497370,
+  "lon": 123.9253526,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Eatery"
+  }
+},
+{
+  "type": "node",
+  "id": 12538061848,
+  "lat": 10.3357519,
+  "lon": 123.9390250,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Fish Planet Eatery"
+  }
+},
+{
+  "type": "node",
+  "id": 12538061854,
+  "lat": 10.3357814,
+  "lon": 123.9389710,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Eatery"
+  }
+},
+{
+  "type": "node",
+  "id": 12585148901,
+  "lat": 10.3380052,
+  "lon": 123.9457641,
+  "tags": {
+    "amenity": "cafe",
+    "cuisine": "coffee_shop",
+    "name": "Don Macchiatos"
+  }
+},
+{
+  "type": "node",
+  "id": 12628076148,
+  "lat": 10.3263518,
+  "lon": 123.9325916,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Hi-Fi Family KTV",
+    "opening_hours": "Mo-Su 13:00-01:00"
+  }
+},
+{
+  "type": "node",
+  "id": 12628079822,
+  "lat": 10.3264201,
+  "lon": 123.9328633,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Cap Daily Cafe"
+  }
+},
+{
+  "type": "node",
+  "id": 12628081593,
+  "lat": 10.3262615,
+  "lon": 123.9331533,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Cafe Namoo"
+  }
+},
+{
+  "type": "node",
+  "id": 12735881155,
+  "lat": 10.3538945,
+  "lon": 123.9215672,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Ashbrent Food Hub"
+  }
+},
+{
+  "type": "node",
+  "id": 12735881185,
+  "lat": 10.3546950,
+  "lon": 123.9208440,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "HM Food Hub"
+  }
+},
+{
+  "type": "node",
+  "id": 12735886501,
+  "lat": 10.3549957,
+  "lon": 123.9205677,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Remy's"
+  }
+},
+{
+  "type": "node",
+  "id": 12743913387,
+  "lat": 10.3511009,
+  "lon": 123.9239983,
+  "tags": {
+    "amenity": "cafe",
+    "name": "7211 Bar & Resto"
+  }
+},
+{
+  "type": "node",
+  "id": 12743913400,
+  "lat": 10.3513882,
+  "lon": 123.9237595,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Mom & Sons' Cafe"
+  }
+},
+{
+  "type": "node",
+  "id": 12743939301,
+  "lat": 10.3514172,
+  "lon": 123.9237341,
+  "tags": {
+    "amenity": "restaurant",
+    "mobile": "+63 917 555 7055",
+    "name": "Mom & Sons' Bellycious",
+    "phone": "+63 32 520 3703"
+  }
+},
+{
+  "type": "node",
+  "id": 12743939310,
+  "lat": 10.3519416,
+  "lon": 123.9233197,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Aileen Eatery"
+  }
+},
+{
+  "type": "node",
+  "id": 12743939343,
+  "lat": 10.3523803,
+  "lon": 123.9229555,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Rich B Carenderia"
+  }
+},
+{
+  "type": "node",
+  "id": 12743939344,
+  "lat": 10.3524423,
+  "lon": 123.9228999,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Rich B Kan-anan"
+  }
+},
+{
+  "type": "node",
+  "id": 12747133995,
+  "lat": 10.3484347,
+  "lon": 123.9261997,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Dreamers Coffee @37"
+  }
+},
+{
+  "type": "node",
+  "id": 13081377472,
+  "lat": 10.3258908,
+  "lon": 123.9345548,
+  "tags": {
+    "addr:building": "Building 3",
+    "addr:housename": "Parkmall",
+    "amenity": "restaurant",
+    "name": "Chika-an"
+  }
+},
+{
+  "type": "node",
+  "id": 13143913230,
+  "lat": 10.3258825,
+  "lon": 123.9460336,
+  "tags": {
+    "amenity": "cafe",
+    "cuisine": "coffee_shop;milk_tea;all_day_breakfast",
+    "name": "Dayon Café"
+  }
+},
+{
+  "type": "node",
+  "id": 13188173575,
+  "lat": 10.3432211,
+  "lon": 123.9141726,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Enjoy Veniti Café"
+  }
+},
+{
+  "type": "node",
+  "id": 13190726409,
+  "lat": 10.3428403,
+  "lon": 123.9188516,
+  "tags": {
+    "addr:housenumber": "880 A OITC 1",
+    "addr:street": "A. S. Fortuna Street",
+    "addr:unit": "1-101",
+    "amenity": "cafe",
+    "check_date": "2025-10-03",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name": "The Matcha Tokyo",
+    "opening_hours": "10:00-22:00",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "website": "https://www.the-matcha.tokyo/en/pages/cafe"
+  }
+},
+{
+  "type": "node",
+  "id": 13206171236,
+  "lat": 10.3419994,
+  "lon": 123.9186908,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "Starbucks",
+    "brand:wikidata": "Q37158",
+    "brand:wikipedia": "en:Starbucks",
+    "cuisine": "coffee_shop",
+    "name": "Starbucks",
+    "official_name": "Starbucks Coffee",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13357218233,
+  "lat": 10.3544842,
+  "lon": 123.9213597,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "No Problem STK"
+  }
+},
+{
+  "type": "node",
+  "id": 13481354501,
+  "lat": 10.3249326,
+  "lon": 123.9367000,
+  "tags": {
+    "addr:street": "Ouano Avenue",
+    "amenity": "cafe",
+    "cuisine": "coffee_shop",
+    "name": "Wallstreet Coffee + Bar",
+    "opening_hours": "Mo-Su 06:00-22:00"
+  }
+},
+{
+  "type": "node",
+  "id": 13481819601,
+  "lat": 10.3251009,
+  "lon": 123.9345555,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "The Dessert Factory",
+    "opening_hours": "Mo-Su 07:00-21:00"
+  }
+},
+{
+  "type": "node",
+  "id": 13542479687,
+  "lat": 10.3411373,
+  "lon": 123.9197335,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "ramen",
+    "name": "Hamakaze Ramen"
+  }
+},
+{
+  "type": "node",
+  "id": 13542479698,
+  "lat": 10.3411887,
+  "lon": 123.9196068,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Gold n' Fresh Café & Bakeshop"
+  }
+},
+{
+  "type": "node",
+  "id": 13542482042,
+  "lat": 10.3415825,
+  "lon": 123.9183730,
+  "tags": {
+    "name": "Red Radisson",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 13542482074,
+  "lat": 10.3424843,
+  "lon": 123.9169125,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "korean",
+    "name": "Bunsik"
+  }
+},
+{
+  "type": "node",
+  "id": 13542482075,
+  "lat": 10.3425014,
+  "lon": 123.9168676,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "philippine",
+    "name": "Sinigang Station"
+  }
+},
+{
+  "type": "node",
+  "id": 13542482077,
+  "lat": 10.3425344,
+  "lon": 123.9167731,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "asian",
+    "name": "Taitong Steamers Foods",
+    "phone": "+63 918 636 1321 ; +63 917 808 8808 ; +63 32 2390023"
+  }
+},
+{
+  "type": "node",
+  "id": 13542482120,
+  "lat": 10.3433220,
+  "lon": 123.9138746,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "3k's Eatery"
+  }
+},
+{
+  "type": "node",
+  "id": 13545205030,
+  "lat": 10.3388515,
+  "lon": 123.9266436,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "korean",
+    "name": "Cebu Duri Pocha",
+    "phone": "+63 912 486 2222"
+  }
+},
+{
+  "type": "node",
+  "id": 13545205033,
+  "lat": 10.3390148,
+  "lon": 123.9260874,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "philippine",
+    "name": "Lively Restaurant"
+  }
+},
+{
+  "type": "node",
+  "id": 13568839968,
+  "lat": 10.3342094,
+  "lon": 123.9339526,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "philippine",
+    "name": "Greg Ambrose Eatery"
+  }
+},
+{
+  "type": "node",
+  "id": 13568839975,
+  "lat": 10.3344578,
+  "lon": 123.9337568,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "philippine",
+    "name": "Eatery"
+  }
+},
+{
+  "type": "node",
+  "id": 13568840754,
+  "lat": 10.3374628,
+  "lon": 123.9300753,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Zus Coffee"
+  }
+},
+{
+  "type": "node",
+  "id": 13568840756,
+  "lat": 10.3378053,
+  "lon": 123.9297688,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "philippine",
+    "name": "Mam Linda Food Corner"
+  }
+},
+{
+  "type": "node",
+  "id": 13571704080,
+  "lat": 10.3324224,
+  "lon": 123.9347257,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Pitstop BBQ Haus"
+  }
+},
+{
+  "type": "node",
+  "id": 13597254932,
+  "lat": 10.3376602,
+  "lon": 123.9304087,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "japanese",
+    "name": "Fujisan"
+  }
+},
+{
+  "type": "node",
+  "id": 13597254967,
+  "lat": 10.3368540,
+  "lon": 123.9316935,
+  "tags": {
+    "amenity": "cafe",
+    "name": "iPak Island Coffee by Current"
+  }
+},
+{
+  "type": "node",
+  "id": 13597254974,
+  "lat": 10.3365358,
+  "lon": 123.9321136,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "turkish",
+    "name": "Leylam"
+  }
+},
+{
+  "type": "node",
+  "id": 13597254982,
+  "lat": 10.3362996,
+  "lon": 123.9324221,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Alquemie Cafe and Bistro"
+  }
+},
+{
+  "type": "node",
+  "id": 13597254983,
+  "lat": 10.3361795,
+  "lon": 123.9325951,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "korean",
+    "name": "GolMok Kitchen"
+  }
+},
+{
+  "type": "node",
+  "id": 13613632360,
+  "lat": 10.3412256,
+  "lon": 123.9202043,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "barbecue",
+    "name": "Cebu Uno"
+  }
+},
+{
+  "type": "node",
+  "id": 13613646022,
+  "lat": 10.3398001,
+  "lon": 123.9242276,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Pickup Coffee"
+  }
+},
+{
+  "type": "node",
+  "id": 13616533061,
+  "lat": 10.3425344,
+  "lon": 123.9173269,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Precious Brew Cafe"
+  }
+},
+{
+  "type": "node",
+  "id": 13619404196,
+  "lat": 10.3434256,
+  "lon": 123.9149974,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Allegro Beverage"
+  }
+},
+{
+  "type": "node",
+  "id": 13633017465,
+  "lat": 10.3395297,
+  "lon": 123.9240157,
+  "tags": {
+    "addr:city": "Mandaue City",
+    "addr:postcode": "6014",
+    "addr:street": "A. S. Fortuna Street",
+    "amenity": "restaurant",
+    "name": "Matias Inato Food Haus"
+  }
+},
+{
+  "type": "node",
+  "id": 13741630385,
+  "lat": 10.3263196,
+  "lon": 123.9329961,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Topix Nordisk Restobar"
+  }
+},
+{
+  "type": "node",
+  "id": 13769014802,
+  "lat": 10.3200839,
+  "lon": 123.9382660,
+  "tags": {
+    "addr:postcode": "6014",
+    "addr:street": "Mandani Bay Avenue",
+    "amenity": "cafe",
+    "cuisine": "american;korean",
+    "name": "Snow Café",
+    "opening_hours": "Mo-Su 09:00-23:00"
+  }
+},
+{
+  "type": "way",
+  "id": 134296039,
+  "center": {
+    "lat": 10.3364411,
+    "lon": 123.9322878
+  },
+  "nodes": [
+    1477408849,
+    1477408851,
+    1477408852,
+    1477408853,
+    1477408850,
+    11406969609,
+    1477408904,
+    1477408849
+  ],
+  "tags": {
+    "addr:housenumber": "219",
+    "addr:street": "A.S. Fortuna",
+    "amenity": "restaurant",
+    "branch": "Nonki Main",
+    "building": "yes",
+    "cuisine": "japanese",
+    "name": "Nonki",
+    "name:ja": "呑ん気",
+    "opening_hours": "Mo-Su 11:00-14:00, 16:30-21:00",
+    "phone": "+63 32 344 5837",
+    "website": "https://nonki.ph"
+  }
+},
+{
+  "type": "way",
+  "id": 245656779,
+  "center": {
+    "lat": 10.3315476,
+    "lon": 123.9356937
+  },
+  "nodes": [
+    2528103428,
+    2528103416,
+    2528103384,
+    2528103392,
+    2528103428
+  ],
+  "tags": {
+    "addr:city": "Mandaue",
+    "addr:housenumber": "727",
+    "addr:postcode": "6014",
+    "addr:province": "Cebu",
+    "addr:street": "A. S. Fortuna Street",
+    "air_conditioning": "yes",
+    "building": "hotel",
+    "internet_access": "wlan",
+    "name": "Andy Hotel",
+    "phone": "+63 32 5209988",
+    "source": "Bing, 2011-7",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 248908482,
+  "center": {
+    "lat": 10.3274264,
+    "lon": 123.9209824
+  },
+  "nodes": [
+    2556224503,
+    5906125316,
+    5906125315,
+    5906125317,
+    2556224508,
+    2556224510,
+    2556224503
+  ],
+  "tags": {
+    "addr:city": "Cebu City",
+    "addr:postcode": "6000",
+    "addr:street": "F. Cabahug Street",
+    "building": "hotel",
+    "building:levels": "15",
+    "height": "56.6",
+    "name": "Cityscape Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 291715728,
+  "center": {
+    "lat": 10.3276314,
+    "lon": 123.9220846
+  },
+  "nodes": [
+    2952015611,
+    2952015608,
+    2952015609,
+    2952015610,
+    2952015611
+  ],
+  "tags": {
+    "addr:city": "Mandaue City",
+    "addr:postcode": "6014",
+    "addr:street": "Hernan Cortes Street",
+    "addr:street:corner": "Santa Rita Street",
+    "building": "hotel",
+    "building:levels": "9",
+    "height": "34.4",
+    "name": "Alpa City Suites",
+    "smoking": "no",
+    "tactile_paving": "no",
+    "tourism": "hotel",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 302696685,
+  "center": {
+    "lat": 10.3381419,
+    "lon": 123.9245519
+  },
+  "nodes": [
+    3069596294,
+    3069596295,
+    3069596296,
+    3069596297,
+    3069596294
+  ],
+  "tags": {
+    "addr:city": "Mandaue City",
+    "addr:housenumber": "818",
+    "addr:postcode": "6014",
+    "addr:street": "Hernan Cortes Street",
+    "building": "hotel",
+    "name": "Lylie Hotel",
+    "smoking": "no",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 407086568,
+  "center": {
+    "lat": 10.3247458,
+    "lon": 123.9369434
+  },
+  "nodes": [
+    4091239332,
+    4091239333,
+    4091239334,
+    9804952658,
+    9804992641,
+    9804992635,
+    9804992729,
+    9804992745,
+    9804952639,
+    4091239335,
+    9804992706,
+    9804952679,
+    4091239332
+  ],
+  "tags": {
+    "addr:street": "Ouano Avenue",
+    "building": "hotel",
+    "building:levels": "6",
+    "check_date": "2025-01-19",
+    "height": "27.9",
+    "name": "Bai Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 483144385,
+  "center": {
+    "lat": 10.3303393,
+    "lon": 123.9351915
+  },
+  "nodes": [
+    4758970412,
+    4758970413,
+    4758970414,
+    4758970415,
+    4758970412
+  ],
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Guizo Barbequehan"
+  }
+},
+{
+  "type": "way",
+  "id": 494400652,
+  "center": {
+    "lat": 10.3619528,
+    "lon": 123.9491171
+  },
+  "nodes": [
+    4861575915,
+    4861575914,
+    4861575913,
+    4861575912,
+    4861575915
+  ],
+  "tags": {
+    "addr:city": "Mandaue",
+    "addr:street": "H. Abellana Street",
+    "amenity": "restaurant",
+    "building": "yes",
+    "building:levels": "2",
+    "name": "Mares"
+  }
+},
+{
+  "type": "way",
+  "id": 541467195,
+  "center": {
+    "lat": 10.3259566,
+    "lon": 123.9322737
+  },
+  "nodes": [
+    5235896695,
+    5235896696,
+    5160142922,
+    5235896698,
+    5235896695
+  ],
+  "tags": {
+    "building": "yes",
+    "name": "Big Hotel",
+    "tourism": "hotel",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 542522251,
+  "center": {
+    "lat": 10.3417121,
+    "lon": 123.9192504
+  },
+  "nodes": [
+    5245145030,
+    5245145031,
+    5245145032,
+    5245145033,
+    5245145030
+  ],
+  "tags": {
+    "amenity": "cafe",
+    "building": "yes",
+    "cuisine": "coffee_shop",
+    "internet_access": "wlan",
+    "name": "Coffee Bean and Tea Leaf"
+  }
+},
+{
+  "type": "way",
+  "id": 627396782,
+  "center": {
+    "lat": 10.3255559,
+    "lon": 123.9278341
+  },
+  "nodes": [
+    5922604434,
+    5922604433,
+    4679414095,
+    5922604432,
+    5922604434
+  ],
+  "tags": {
+    "building": "yes",
+    "contact:mobile": "+63 933 034 0561",
+    "email": "reservations@leopehotelcebu.com",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name": "Leope Grand Hotel",
+    "phone": "+63 32 417 3987",
+    "smoking": "no",
+    "stars": "3",
+    "tourism": "hotel",
+    "website": "https://www.leopehotelcebu.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 628692831,
+  "center": {
+    "lat": 10.3387837,
+    "lon": 123.9290768
+  },
+  "nodes": [
+    5935765657,
+    5935765656,
+    5935765659,
+    5935765631,
+    5935765657
+  ],
+  "tags": {
+    "landuse": "commercial",
+    "name": "Allure Hotel & Suites",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 893235378,
+  "center": {
+    "lat": 10.3519818,
+    "lon": 123.9570241
+  },
+  "nodes": [
+    8301939637,
+    8301939638,
+    8301939639,
+    8301939640,
+    8301939637
+  ],
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "Pungko_Pungko;Batchoy;Food",
+    "diet:meat": "yes",
+    "name": "Food We Eat | Pungko-Pungko ta Bai"
+  }
+},
+{
+  "type": "way",
+  "id": 921947959,
+  "center": {
+    "lat": 10.3327021,
+    "lon": 123.9437494
+  },
+  "nodes": [
+    8559240590,
+    8559240589,
+    8559240588,
+    8559240587,
+    8559240590
+  ],
+  "tags": {
+    "addr:city": "Mandaue",
+    "addr:housenumber": "11",
+    "addr:postcode": "6014",
+    "addr:province": "Cebu",
+    "addr:street": "A.C. Cortes Avenue",
+    "addr:unit": "Door",
+    "amenity": "cafe",
+    "building": "commercial",
+    "cuisine": "coffee_shop;pasta;sandwich;cake;filipino;korean;american",
+    "internet_access": "yes",
+    "internet_access:fee": "customers",
+    "mapillary": "160254795953284",
+    "mobile": "09078868818",
+    "name": "Psalms Coffee & Pastries Cebu",
+    "opening_hours": "Mo-Su 08:00-23:00",
+    "outdoor_seating": "no",
+    "phone": "(032)2561780"
+  }
+},
+{
+  "type": "way",
+  "id": 933696795,
+  "center": {
+    "lat": 10.3338655,
+    "lon": 123.9375589
+  },
+  "nodes": [
+    4741672702,
+    8654021745,
+    8654021744,
+    8654021743,
+    4741672702
+  ],
+  "tags": {
+    "addr:city": "Mandaue",
+    "addr:street": "M.C. Briones Street",
+    "building": "hotel",
+    "description": "2017 - spacious, nice, clean, new",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "mapillary": "4433490263336072",
+    "name": "Metro Park Hotel",
+    "phone": "+63-520 5670;+63-933-103 1982",
+    "tourism": "hotel",
+    "website": "https://metroparkhotelmandaue.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 935192302,
+  "center": {
+    "lat": 10.3401308,
+    "lon": 123.9251082
+  },
+  "nodes": [
+    7016154660,
+    8666252391,
+    8666252392,
+    8666252393,
+    7016154660
+  ],
+  "tags": {
+    "addr:city": "Mandaue City",
+    "addr:housenumber": "1620",
+    "addr:postcode": "6014",
+    "addr:street": "Hernan Cortes Street",
+    "building": "yes",
+    "internet_access": "yes",
+    "name": "Cargotel Travel Inn",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 1068030730,
+  "center": {
+    "lat": 10.3350905,
+    "lon": 123.9343593
+  },
+  "nodes": [
+    9804992738,
+    6524853578,
+    9804952643,
+    9804952704,
+    9804992744,
+    9804992661,
+    9804952711,
+    9804992735,
+    9804992634,
+    9804992722,
+    9804992697,
+    9804992738
+  ],
+  "tags": {
+    "addr:city": "Mandaue City",
+    "addr:housenumber": "165",
+    "addr:street": "A. S. Fortuna Street",
+    "brand": "Toyoko Inn",
+    "brand:wikidata": "Q1320541",
+    "building:levels": "19",
+    "building:part": "yes",
+    "height": "86",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "name": "Toyoko Inn",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 1068030755,
+  "center": {
+    "lat": 10.3384202,
+    "lon": 123.9540014
+  },
+  "nodes": [
+    9804952666,
+    9804992691,
+    9804992627,
+    13816698369,
+    13077379350,
+    13816698368,
+    9804992696,
+    9804992639,
+    9804952666
+  ],
+  "tags": {
+    "building": "hotel",
+    "building:levels": "6",
+    "height": "27.4",
+    "name": "Maayo Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 1157363324,
+  "center": {
+    "lat": 10.3213813,
+    "lon": 123.9215751
+  },
+  "nodes": [
+    12958787882,
+    12958787880,
+    12958787886,
+    12958787884,
+    12958787887,
+    12958787885,
+    12958787883,
+    10763205123,
+    12958787882
+  ],
+  "tags": {
+    "addr:city": "Mandaue",
+    "addr:district": "Subangdaku",
+    "addr:postcode": "6014",
+    "addr:province": "Cebu",
+    "addr:street": "Lopez Jaena Street",
+    "air_conditioning": "no",
+    "amenity": "restaurant",
+    "brand": "Handuraw Pizza",
+    "cuisine": "pizza",
+    "delivery": "yes",
+    "description": "Cebu's best-tasting thin crust pizzas, Beer Below Zero, rice bowls, and more in a venue supportive of local music and the arts!",
+    "diet:local": "yes",
+    "internet_access": "wlan",
+    "name": "Handuraw Pizza",
+    "official_name": "Handuraw Pizza",
+    "opening_hours": "Mo-Su 11:00-00:00",
+    "outdoor": "yes",
+    "phone": "+63322538706",
+    "website": "https://handurawpizza.com"
+  }
+},
+{
+  "type": "way",
+  "id": 1181503451,
+  "center": {
+    "lat": 10.3386402,
+    "lon": 123.9461900
+  },
+  "nodes": [
+    10972235650,
+    10972235651,
+    10972235652,
+    10972235653,
+    10972235654,
+    10972235650
+  ],
+  "tags": {
+    "addr:city": "Mandaue City",
+    "addr:postcode": "6014",
+    "addr:street": "S.B. Cabahug Street",
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "chicken;liempo",
+    "name": "Mags Manok & Liempo - Ibabao-Mandaue Branch",
+    "opening_hours": "Mo-Su 09:00-21:00",
+    "payment:bpi": "yes",
+    "payment:cash": "yes",
+    "payment:gcash": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1230048032,
+  "center": {
+    "lat": 10.3372872,
+    "lon": 123.9314897
+  },
+  "nodes": [
+    11406969087,
+    11406969403,
+    11406969381,
+    11406969120,
+    11406969323,
+    11406959463,
+    11406969489,
+    11406969231,
+    13597254960,
+    13597254961,
+    13597254959,
+    11406969087
+  ],
+  "tags": {
+    "building": "yes",
+    "name": "The Orchard",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 1353297102,
+  "center": {
+    "lat": 10.3553025,
+    "lon": 123.9206689
+  },
+  "nodes": [
+    12522204027,
+    12522204026,
+    12522204025,
+    12522204024,
+    12522204027
+  ],
+  "tags": {
+    "building": "yes",
+    "name": "Cinefandel Suites Co.",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 1353305380,
+  "center": {
+    "lat": 10.3546390,
+    "lon": 123.9216205
+  },
+  "nodes": [
+    12522261804,
+    12522261805,
+    12522261810,
+    8585815320,
+    12522261834,
+    12522261807,
+    12522261806,
+    12522261808,
+    12522256798,
+    12522256797,
+    12522261801,
+    12522261809,
+    12522261804
+  ],
+  "tags": {
+    "amenity": "restaurant",
+    "check_date": "2025-02-20",
+    "cuisine": "filipino;barbecue",
+    "name": "No Problem STK",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1422947347,
+  "center": {
+    "lat": 10.3275145,
+    "lon": 123.9465764
+  },
+  "nodes": [
+    11468737469,
+    13076881221,
+    13076881220,
+    13076881219,
+    13076881218,
+    13076881217,
+    11468737469
+  ],
+  "tags": {
+    "addr:street": "D.M. Cortes Avenue",
+    "bubbleid": "297993424",
+    "building": "hotel",
+    "contact:facebook": "@NewEraMandaueBudgetHotel",
+    "contact:phone": "+63999 888 9592",
+    "name": "New Era",
+    "old_name": "New Era Inn",
+    "opening_hours": "24/7",
+    "previously": "n11468737469",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 1512670026,
+  "center": {
+    "lat": 10.3383884,
+    "lon": 123.9540678
+  },
+  "nodes": [
+    13821948066,
+    13821948065,
+    13821948064,
+    2380803716,
+    2380803715,
+    13821948066
+  ],
+  "tags": {
+    "addr:street": "D.M. Cortes Avenue",
+    "name": "Maayo Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 1513898594,
+  "center": {
+    "lat": 10.3399181,
+    "lon": 123.9522353
+  },
+  "nodes": [
+    13830196057,
+    13830196056,
+    13830196055,
+    13830196054,
+    13830196057
+  ],
+  "tags": {
+    "amenity": "cafe",
+    "building": "yes",
+    "name": "Starblack Cafe"
+  }
+}
+
+  ]
+}

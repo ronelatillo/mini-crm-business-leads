@@ -35,7 +35,7 @@ export default function LeadPage() {
             <h1 className="lead-page-title">Leads</h1>
             {leads.pageData && (
               <span className="lead-page-total">
-                {leads.pageData.totalElements.toLocaleString()} total
+                {leads.pageData.totalElements.toLocaleString()} matching
               </span>
             )}
           </div>
