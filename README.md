@@ -1,6 +1,6 @@
 # Cube CRM: Mini CRM for Business Leads
 
-A small CRM for finding Philippine restaurants, cafés, and hotels and checking the source of each lead. It loads 1,349 leads in Cebu City, Mandaue, and Lapu-Lapu from OpenStreetMap into a searchable table. You can filter by city or category, open a lead, edit its details, and save a note or a status (New, Contacted, Interested). Edits are stored in a database and appear in the CSV export.
+A small CRM for finding Philippine restaurants, cafés, and hotels and checking the source of each lead. It loads 1,351 leads in Cebu City, Mandaue, and Lapu-Lapu from OpenStreetMap into a searchable table. You can filter by city or category, open a lead, edit its details, and save a note or a status (New, Contacted, Interested). Edits are stored in a database and appear in the CSV export.
 
 ## Tech stack
 
@@ -93,7 +93,12 @@ The **Source** column and the **Source URL** field link back to the OpenStreetMa
    area["name"="Cebu City"]["admin_level"="6"]->.searchArea;
    area["name"="Mandaue"]["admin_level"="6"]->.searchArea;
    area["name"="Lapu-Lapu"]->.searchArea;
-
+3. For each result, click **Export**, then **raw data directly from Overpass API**, and save the JSON as `raw-cebucity.json`, `raw-mandaue.json`, or `raw-lapulapu.json` in `collection/`.
+4. Run the cleaner from inside `collection/`:
+   ```bash
+   cd collection
+   node clean_leads.js
+   
 ### Fields
 
 | Field | Notes |
