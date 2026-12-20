@@ -63,11 +63,11 @@ To reset the database and reload the original leads:
 1. **Search** by business name or address with the search box.
 2. **Filter** by city and by category.
 3. **Open** a business by clicking its row. A side drawer shows its details.
-4. **Edit** the status, contact details, location, source URL, or notes, then click **Save changes**.
+4. **Edit** the status, contact details, location, source URL, or notes, then click **Save changes**. The category is shown in the drawer header and is read-only.
 5. **Refresh** the page. The edit is still there, because it is stored in the database.
 6. **Export CSV** downloads the leads that match the current search and filters, including the saved status and notes.
 
-The **Source** column and the **Source URL** field link back to the OpenStreetMap record, so a reviewer can verify each business.
+The **Source** column shows where each lead came from. In the drawer, **View on map** opens the OpenStreetMap record, so a reviewer can verify each business.
 
 ## Walkthrough: one lead, from source to export
 
