@@ -78,7 +78,7 @@ export default function LeadTable({
             type="search"
             value={searchText}
             onChange={(event) => setSearchText(event.target.value)}
-            placeholder="Search leads by name, address, email..."
+            placeholder="Search leads by name, address..."
             aria-label="Search leads"
           />
         </label>

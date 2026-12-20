@@ -92,6 +92,9 @@
 .lead-table-export:hover {
   background: #f5faff;
 }
+.lead-table-row{
+  cursor: pointer;
+}
 
 .lead-table-scroll {
   width: 100%;
