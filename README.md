@@ -77,6 +77,12 @@ The **Source** column shows where each lead came from. In the drawer, **View on 
 4. Refresh the page. The status and note are still there.
 5. Click **Export CSV**. The `Mayflower Inn` row shows `Contacted` and your note.
 
+## limitations
+
+- There is no status filter, so modified leads can't be listed by status. The status cards show totals, and the CSV export includes each lead's status and notes.
+- The table is sorted by name and has no column sorting.
+- Search covers business name and address only.
+
 ## Dataset and collection method
 
 - **Source:** OpenStreetMap, collected with the Overpass API.
